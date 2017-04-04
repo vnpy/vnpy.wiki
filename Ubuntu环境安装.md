@@ -1,3 +1,5 @@
+**作者：雪山**
+
 ## 1. 为什么在Ubuntu上运行vn.trader？
 
 **Windows**
