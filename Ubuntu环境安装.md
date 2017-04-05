@@ -33,7 +33,7 @@
 
 ***安装流程如下：***
 
-![安装流程](http://img.blog.csdn.net/20170330225443718?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![安装流程](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21flowinstall.png)
 
 
 我们每个人的硬件环境都不一样，难免会出现一些这样那样的错，所以**详细流程**会把每个步骤进行详细的描述和解释，方便大家去有针对性的排错。
@@ -43,7 +43,7 @@
 
 这里简单讲一下Ubuntu的引导，分为**传统引导**和**UEFI引导**，不解释细节，从现在的硬件发展趋势来看建议用UEFI引导，而且操作起来非常的简单。把下载下来的ISO文件全部解压到Fat32分区的U盘中，从U盘启动即可，这样安装下来就默认是UEFI引导。
 
-如果在Ubuntu安装过程中有什么问题请看2.2.1
+如果在Ubuntu安装过程中有什么问题请看[2.2.1](#221-ubuntu%E7%9A%84%E5%AE%89%E8%A3%85)
 #### 2.1.2 让后续的安装快一点
 
 为什么要写这一节？在安装过程当中需要安装和更新很多软件，大家的网络环境各不一样，而且默认环境下有些软件源是指向的国外，直接在默认环境下进行安装和更新可能会很慢，所以需要根据不同的网络环境设置不同的软件源（apt 和 pip）。
@@ -52,15 +52,15 @@
 
 操作步骤如下：
 
-![apt源设置](http://img.blog.csdn.net/20170330230534209?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![apt源设置](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21211flowaptupdatesource.png)
 
-![设置](http://img.blog.csdn.net/20170219103704720?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![设置](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21212setting.png)
 
-![软件和更新](http://img.blog.csdn.net/20170219103758267?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![软件和更新](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21213softandupdate.png)
 
-![其他站点](http://img.blog.csdn.net/20170219103907086?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![其他站点](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21214othersites.png)
 
-![选择最佳服务器](http://img.blog.csdn.net/20170219103931665?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![选择最佳服务器](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/21215bestserver.png)
 
 进行上述操作之后，系统会花几分钟时间进行服务器速度的测试。测试完毕之后，点击『选择服务器』，后面根据提示输入密码和重新载入软件信息即可。
 
@@ -94,11 +94,11 @@ chmod +x Anaconda2-4.0.0-Linux-x86_64.sh
 ```
 然后开始进行安装
 
-![Anaconda 安装中](http://img.blog.csdn.net/20170219104615393?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![Anaconda 安装中](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/2131anacondainstall.png)
 
 后面根据提示按回车或者输入yes即可，要注意一下在提示是否要在.bashrc文件中更新PATH变量时，一定要输入Yes
 
-![输入yes](http://img.blog.csdn.net/20170219105110038?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![输入yes](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/2132recommandyes.png)
 
 安装完毕之后执行如下命令让bash的配置文件即时生效
 ```bash
@@ -106,7 +106,7 @@ source ~/.bashrc
 ```
 执行完之后执行python命令进行验证，如果安装成功会出现 Anaconda 4.0.0 的字样
 
-![Python环境安装成功](http://img.blog.csdn.net/20170219105202212?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![Python环境安装成功](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/2133verifyifsuccess.png)
 
 #### 2.1.4 安装相关依赖项
 执行如下两行命令分别安装应用软件和pip的库
@@ -124,7 +124,7 @@ vn.py项目的地址为：[https://github.com/vnpy/vnpy](https://github.com/vnpy
 
 **下载zip包**
 
-![下载zip包](http://img.blog.csdn.net/20170219105822861?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![下载zip包](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/2151downloadcodezip.png)
 
 **用Git进行同步**
 
@@ -142,7 +142,7 @@ git clone https://github.com/vnpy/vnpy.git
 [怎么样把一个项目同步到本地](https://help.github.com/articles/cloning-a-repository/#platform-windows) 
 
 #### 2.1.6 运行
-请参见章节4
+请参见[章节4](#4-%E6%88%90%E5%8A%9F%E8%BF%90%E8%A1%8C)
 
 ### 2.2 详细流程
 #### 2.2.1 Ubuntu的安装
@@ -150,18 +150,18 @@ git clone https://github.com/vnpy/vnpy.git
 
 **1. 磁盘分区未对齐导致无法安装**
 
-详情请见5.1
+详情请见[5.1](#51-ubuntu%E5%AE%89%E8%A3%85%E6%8F%90%E7%A4%BA%E5%88%86%E5%8C%BA%E6%9C%AA%E5%AF%B9%E9%BD%90%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E6%97%A0%E6%B3%95%E5%AE%89%E8%A3%85)
 
 **2. 安装完成后无法引导**
 
-详情请见5.2
+详情请见[5.2](#52-ubuntu%E5%AE%89%E8%A3%85%E5%AE%8C%E6%88%90%E5%90%8E%E6%97%A0%E6%B3%95%E5%BC%95%E5%AF%BC)
 
 #### 2.2.2 让后续的安装快一点
-这一小节注意一下如果在安装完python环境后，pip安装还是很慢或者显示下载包不是来自于https://pypi.tuna.tsinghua.edu.cn，就再执行一下修改pip.conf的操作。
+这一小节注意一下如果在安装完python环境后，pip安装还是很慢或者显示下载包不是来自于>https://pypi.tuna.tsinghua.edu.cn ，就再执行一下修改pip.conf的操作。
 #### 2.2.3 安装Python环境
 其实ubuntu原生是有python环境的，但是为了方便我们安装Anaconda，自带了非常多的科学计算库，把后面非常繁杂的依赖库安装变得非常简单。
 
-在2.1.3中强调了在更新PATH变量时一定要输入yes，是因为Anaconda采用的是更新PATH变量的方法替换的原生的python环境，如果不输入yes，在终端中执行python时还是会执行系统自带的python。
+在[2.1.3](#213-%E5%AE%89%E8%A3%85python%E7%8E%AF%E5%A2%83)中强调了在更新PATH变量时一定要输入yes，是因为Anaconda采用的是更新PATH变量的方法替换的原生的python环境，如果不输入yes，在终端中执行python时还是会执行系统自带的python。
 
 我们来看看.bashrc文件当中的最后几行内容：
 ```bash
@@ -268,18 +268,18 @@ vn.trader的黑色主题(qt4)，大家可以根据自己的需要进行安装
 如果有需要，我们是可以对接口的封装代码进行修改并重新编译的。先了解一下编译出来的输出文件是什么？如何使用？ 本小节以ctp行情模块为例来讲解一下。
 
 
-![vnctpmd](http://img.blog.csdn.net/20170330230952246?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![vnctpmd](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/31flowvnctpmd.png)
 
 这是ctp行情模块的调用关系，libthostmduserapi.so 这个是**官方提供**的行情库，是给c++使用的。vnctpmd.so 是我们自己写的一层封装，给python调用的，这就是我们可以重新编译的模块。
 
 ### 3.1 同步代码
-请参照2.1.5，编译的源码目录是vn.ctp，里面有行情模块vnctpmd和交易模块vnctptd。
+请参照[2.1.5](#215-%E5%90%8C%E6%AD%A5%E4%BB%A3%E7%A0%81)，编译的源码目录是vn.ctp，里面有行情模块vnctpmd和交易模块vnctptd。
 
 ### 3.2 编写CMakeLists.txt
 其实该文件已经编写好了，只要不是变更太多，都不需要变更该文件。这个文件是编译工具cmake配置文件。其实在ubuntu下编译api非常的方便，安装依赖库cmake和boost，运行build.sh就行。
 
 ### 3.3 安装依赖库
-请参照2.2.4中的libboost-all-dev和cmake项
+请参照[2.2.4](#224-%E5%AE%89%E8%A3%85%E7%9B%B8%E5%85%B3%E4%BE%9D%E8%B5%96%E9%A1%B9)中的libboost-all-dev和cmake项
 
 ### 3.4 运行 build.sh
 
@@ -331,23 +331,23 @@ subAddress = 'tcp://localhost:0602'
 ```
 把localhost替换成服务端的ip地址即可
 
-![成功运行](http://img.blog.csdn.net/20170219105949754?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![成功运行](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/41successnoctp.png)
 
 ？？是不是少了点什么？说好了的ctp和lts接口呢？
-参照5.3操作完之后再次运行
+参照[5.3](#53-%E6%97%A0%E6%B3%95%E8%AF%86%E5%88%ABctp%E5%92%8Clts%E6%8E%A5%E5%8F%A3)操作完之后再次运行
 
-![成功运行](http://img.blog.csdn.net/20170318214726101?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![成功运行](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/42success.png)
 
 
 ## 5. 附录
 ### 5.1 Ubuntu安装提示分区未对齐错误导致无法安装
 这个错很大机率发生在某些机械硬盘手动分区后
 
-![分区对齐错误](http://img.blog.csdn.net/20170219143236749?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![分区对齐错误](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/511alignerror.png)
 
 不过解决这个问题也不复杂，在Windows下用DiskGenius先把区分好，不管是传统启动还是GPT+UEFI都可以按下图的分区来分。分好后再重新安装即可，重新安装时可以选择重新格式化。
 
-![分区后](http://img.blog.csdn.net/20170219173220086?watermark/2/text/dm5weQ==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![分区后](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/512rightpartition.png)
 
 
 ### 5.2 Ubuntu安装完成后无法引导
@@ -413,7 +413,7 @@ sudo ln -s /home/vnpy/vnpy/vn.lts/ltsapi/securityqueryapi.so /usr/lib/libsecurit
 sudo ln -s /home/vnpy/vnpy/vn.lts/ltsapi/securitytraderapi.so /usr/lib/libsecuritytraderapi.so
 ```
 
-### 5.3 ta-lib的安装
+### 5.4 ta-lib的安装
 
 ```bash
 conda install -c quantopian ta-lib=0.4.9
@@ -421,7 +421,7 @@ conda install -c quantopian ta-lib=0.4.9
 该命令同时也会对Anaconda2进行更新，所以执行后可能不仅仅是安装ta-lib，也有可能要安装其他的更新包，询问是否要处理时输入Y即可。
 
 
-### 5.4 mongodb 客户端的安装 
+### 5.5 mongodb 客户端的安装 
 
 我这边选择了两款：robomongo，免费，速度快，但是没有自动补全提示，打开软件后缺少一些统计信息（集合的记录条数等等）。mongobooster，收费，有自动补全提示，打开软件后每个集合的统计信息很详细，但是如果集合里面的数据一多就慢。大家可以根据自己的喜好进行选择。
 
@@ -438,7 +438,7 @@ conda install -c quantopian ta-lib=0.4.9
 - 在bin目录下右键robomongo，选择“创建链接”
 - 把新创建出来的链接文件拖到桌面即可
 
-### 5.5 python IDE的安装
+### 5.6 python IDE的安装
 
 推荐pycharm和sublime。还是主推一下pycharm，工程化开发非常方便，也适合新人，有自动提示，符号查找，一键格式化，调试等功能，非常强大。sublime比较简洁，打开速度快。各有各的特点和应用场景。
 
@@ -456,7 +456,7 @@ conda install -c quantopian ta-lib=0.4.9
 
 下载官方deb包，双击安装即可。
 
-### 5.6 对ubuntu的远程操作
+### 5.7 对ubuntu的远程操作
 
 
 对于ubuntu的远程操作有两种方式：ssh和vnc
