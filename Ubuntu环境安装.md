@@ -157,7 +157,7 @@ git clone https://github.com/vnpy/vnpy.git
 详情请见[5.2](#52-ubuntu%E5%AE%89%E8%A3%85%E5%AE%8C%E6%88%90%E5%90%8E%E6%97%A0%E6%B3%95%E5%BC%95%E5%AF%BC)
 
 #### 2.2.2 让后续的安装快一点
-这一小节注意一下如果在安装完python环境后，pip安装还是很慢或者显示下载包不是来自于>https://pypi.tuna.tsinghua.edu.cn ，就再执行一下修改pip.conf的操作。
+这一小节注意一下如果在安装完python环境后，pip安装还是很慢或者显示下载包不是来自于https://pypi.tuna.tsinghua.edu.cn ，就再执行一下修改pip.conf的操作。
 #### 2.2.3 安装Python环境
 其实ubuntu原生是有python环境的，但是为了方便我们安装Anaconda，自带了非常多的科学计算库，把后面非常繁杂的依赖库安装变得非常简单。
 
