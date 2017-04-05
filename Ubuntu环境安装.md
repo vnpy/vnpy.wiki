@@ -1,5 +1,22 @@
 **作者：雪山**
 
+**目录**
+- [1.为什么在Ubuntu上运行vn.trader？](#1-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8ubuntu%E4%B8%8A%E8%BF%90%E8%A1%8Cvntrader)
+- [2.环境安装](#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+	- [2.1 快速安装](#21-%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85)
+	- [2.2 详细流程](#22-%E8%AF%A6%E7%BB%86%E6%B5%81%E7%A8%8B)
+- [3.API编译](#3-api%E7%BC%96%E8%AF%91)
+- [4.成功运行](#4-%E6%88%90%E5%8A%9F%E8%BF%90%E8%A1%8C)
+- [5.附录](#5-%E9%99%84%E5%BD%95)
+	- [5.1 Ubuntu安装提示分区未对齐错误导致无法安装](#51-ubuntu%E5%AE%89%E8%A3%85%E6%8F%90%E7%A4%BA%E5%88%86%E5%8C%BA%E6%9C%AA%E5%AF%B9%E9%BD%90%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E6%97%A0%E6%B3%95%E5%AE%89%E8%A3%85)
+	- [5.2 Ubuntu安装完成后无法引导](#52-ubuntu%E5%AE%89%E8%A3%85%E5%AE%8C%E6%88%90%E5%90%8E%E6%97%A0%E6%B3%95%E5%BC%95%E5%AF%BC)
+	- [5.3 无法识别ctp和lts接口](#53-%E6%97%A0%E6%B3%95%E8%AF%86%E5%88%ABctp%E5%92%8Clts%E6%8E%A5%E5%8F%A3)
+	- [5.4 ta-lib的安装](#54-ta-lib%E7%9A%84%E5%AE%89%E8%A3%85)
+	- [5.5 mongodb 客户端的安装](#55-mongodb-%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%9A%84%E5%AE%89%E8%A3%85)
+	- [5.6 python IDE的安装](#56-python-ide%E7%9A%84%E5%AE%89%E8%A3%85)
+	- [5.7 对ubuntu的远程操作](#57-%E5%AF%B9ubuntu%E7%9A%84%E8%BF%9C%E7%A8%8B%E6%93%8D%E4%BD%9C)
+
+
 ## 1. 为什么在Ubuntu上运行vn.trader？
 
 **Windows**
