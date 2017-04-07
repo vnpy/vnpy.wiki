@@ -27,9 +27,9 @@
 
 * CTA策略
 
-    * 模块文件介绍
-        * 每个文件的功能说明
-        * 文件内模块的关系图
+    * [模块文件介绍](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+        * [每个文件的功能说明](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D#各文件功能说明)
+        * [文件内模块的关系图](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
     * 策略回测
         * 回测引擎API的使用
