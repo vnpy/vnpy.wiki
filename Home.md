@@ -110,7 +110,7 @@
         * 工作原理
         * 封装设计
     * [Interactive Brokers(IB)的API](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
-        * [工作原理](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86#IB API 工作流程)
+        * [工作原理](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86#IB API工作流程)
         * [封装设计](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
     * 其他API
         * oanda
