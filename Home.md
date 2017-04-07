@@ -31,17 +31,17 @@
         * [每个文件的功能说明](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D#各文件功能说明)
         * [文件内模块的关系图](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
-    * 策略回测
-        * 回测引擎API的使用
-        * 读懂回测报告
-        * 参数优化(普通模式)
-        * 多进程优化
+    * [策略回测](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B)
+        * [回测引擎API的使用](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B#回测引擎API的使用)
+        * [读懂回测报告](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B#读懂回测报告)
+        * [参数优化(普通模式)](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B#参数优化(普通模式))
+        * [多进程优化](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B#多进程优化)
 
-    * 策略实盘
-        * 载入策略到CTA引擎
-        * 编写策略实例的json配置文件
-        * 使用CTA监控组件来管理策略的生命周期
-        * 策略实盘过程中的运维细节
+    * [策略实盘](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98)
+        * [载入策略到CTA引擎](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#载入策略到 CTA 引擎)
+        * [编写策略实例的json配置文件](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#编写策略实例的 json 配置文件)
+        * [使用CTA监控组件来管理策略的生命周期](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#使用 CTA 监控组件来管理策略的生命周期)
+        * [策略实盘过程中的运维细节](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#策略实盘过程中的运维细节)
 
     * [策略开发](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91)
         * [策略模板CtaTemplate介绍](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91#一、策略模板CtaTemplate介绍)
@@ -58,20 +58,20 @@
 
 ---
 
-* 行情解决方案
-    * 使用行情记录模块DataRecorder
-    * 配置行情记录的规则
-    * 历史数据下载功能ctaHistory.py
+* [行情解决方案](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+    * [使用行情记录模块DataRecorder](#使用行情记录模块DataRecorder)
+    * [配置行情记录的规则](#配置行情记录的规则)
+    * [历史数据下载功能ctaHistory.py](#历史数据下载功能ctaHistoryData)
 
 ---
 
-* 事件引擎
-    * 事件引擎的结构
-    * 事件引擎的启动和停止
-    * 事件引擎的工作流程
-    * 事件处理函数
-    * 定时器事件
-    * 使用中需要注意的细节
+* [事件引擎](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E)
+    * [事件引擎的结构](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#事件引擎的结构)
+    * [事件引擎的启动和停止](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#事件引擎的启动和停止)
+    * [事件引擎的工作流程](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#事件引擎的工作流程)
+    * [事件处理函数](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#事件处理函数和事件)
+    * [定时器事件](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#定时器事件)
+    * [使用中需要注意的细节](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E#使用中需要注意的细节)
 
 ---
 
