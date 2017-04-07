@@ -43,11 +43,11 @@
         * 使用CTA监控组件来管理策略的生命周期
         * 策略实盘过程中的运维细节
 
-    * 策略开发
-        * 策略模板CtaTemplate介绍
-        * 委托类型
-        * 时间序列数据结构
-        * 使用talib中的技术指标
+    * [策略开发](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91)
+        * [策略模板CtaTemplate介绍](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91#一、策略模板CtaTemplate介绍)
+        * [委托类型](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91#二、委托类型)
+        * [时间序列数据结构](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91#三、时间序列数据结构)
+        * [使用talib中的技术指标](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91#四、使用talib中的技术指标)
 
 ---
 
