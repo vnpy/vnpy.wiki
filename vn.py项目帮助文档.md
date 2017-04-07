@@ -8,10 +8,10 @@
         * Python库：pip安装
         * 成功运行
 
-    * [Ubuntu]()
-        * [环境安装]()
-        * [API编译]()
-        * [成功运行]()
+    * [Ubuntu](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+        * [环境安装](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+        * [API编译](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#3-api%E7%BC%96%E8%AF%91)
+        * [成功运行](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#4-%E6%88%90%E5%8A%9F%E8%BF%90%E8%A1%8C)
 
 ---
 
