@@ -1,5 +1,7 @@
 **作者：吴咸樾**
 
+# IB API的工作原理
+
 ## 背景介绍
 IB API能成为许多量化平台的首选对接通道，不外乎一个原因：Created by traders, for traders。 公司创始人Thomas Peterffy的传奇背景就不多介绍了，关键在于IB背后的高频交易公司TimberHill，有这么一家市场上顶尖的玩家在为公司经纪相关的业务提供建议和各种技术支持，IB才可能同时给客户提供：
 * 提供强到变态的交易平台TWS
@@ -16,8 +18,6 @@ IB API能成为许多量化平台的首选对接通道，不外乎一个原因�
 ## IB API的特点
 1. 使用IB API连接上的不是IB的交易服务器，而是运行于本机的TWS（带图形的交易平台）或者IB Gateway（只提供简单日志的交易路由，适合量化），即使对于FIX接口也是如此。如下图所示：
 ![IB API](http://holowczak.com/wp-content/uploads/ib_api_architecture.png)
-
- 
 
 2. IB API提供了所有的底层源代码，用户在使用时需要自行编译底层API接口部分的组件，提供了一定灵活性的同时，也导致项目开发过程中容易遇到额外的编译问题。
 3. IB API内建了一个比较大的内存缓冲区，回调函数即使阻塞一段时间也基本不会导致API崩溃，所以CTP类API开发时常用的一个回调函数推送的数据必须先进缓冲队列的设计模式就没有必要了，可以把一些可能耗时较长的逻辑直接写在回调函数中（出于程序代码架构的原因仍然不建议这么做，不过对于API封装来说省了很大的力气）。
@@ -399,6 +399,7 @@ void TestCppClient::historicalDataEnd(int reqId, std::string startDateStr, std::
 
 可用IBApi.EClient.reqRealTimeBars函数请求实时K线数据，不过数据的粒度只能是5秒，即每5秒种发送一次OHLC值。数据接收和订阅撤销分别调用IBApi.EWrapper.realtimeBar和IBApi.EClient.cancelRealTimeBars函数。
 
+# 封装设计
 
 ## Python API的结构设计
 ```cpp
