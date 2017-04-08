@@ -38,9 +38,9 @@
         * [多进程优化](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B#多进程优化)
 
     * [策略实盘](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98)
-        * [载入策略到CTA引擎](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#载入策略到 CTA 引擎)
-        * [编写策略实例的json配置文件](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#编写策略实例的 json 配置文件)
-        * [使用CTA监控组件来管理策略的生命周期](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#使用 CTA 监控组件来管理策略的生命周期)
+        * [载入策略到CTA引擎](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#载入策略到CTA 引擎)
+        * [编写策略实例的json配置文件](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#编写策略实例的 json配置文件)
+        * [使用CTA监控组件来管理策略的生命周期](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#使用 CTA监控组件来管理策略的生命周期)
         * [策略实盘过程中的运维细节](https://github.com/vnpy/vnpy/wiki/%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98#策略实盘过程中的运维细节)
 
     * [策略开发](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E4%B9%8B%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91)
@@ -110,8 +110,8 @@
         * 工作原理
         * 封装设计
     * [Interactive Brokers(IB)的API](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
-        * [工作原理](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86#IB API工作流程)
-        * [封装设计](https://github.com/vnpy/vnpy/wiki/IB-API-%E5%B0%81%E8%A3%85%E8%AE%BE%E8%AE%A1)
+        * [工作原理](https://github.com/vnpy/vnpy/wiki/Interactive-Brokers-(IB)-API-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86#API的工作原理)
+        * [封装设计](https://github.com/vnpy/vnpy/wiki/IB-API-%E5%B0%81%E8%A3%85%E8%AE%BE%E8%AE%A1#封装设计)
     * 其他API
         * oanda
         * wind
