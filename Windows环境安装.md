@@ -100,6 +100,15 @@ net start MongoDB
 net stop MongoDB
 ```
 
+# vcredist安装
+
+Visual C++ Redistributable Packages for VS2015
+
+[下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=48145),选择x86和x64版本，并按照默认安装。
+
+
+# pip安装
+
 ### pymongo安装
 安装完MongoDB后，还需要安装python的mongodb包。在命令行中执行以下命令:
 
@@ -115,11 +124,8 @@ pip install msgpack-python
 
 ```
 
-# Visual C++ Redistributable Packages for VS2015 安装
 
-[下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=48145),选择X64版本，并按照默认安装。
-
-### PyQt4安装
+# PyQt4安装
 以==管理员身份==在命令行中运行: 
 ```python
 conda install pyqt=4
@@ -129,19 +135,21 @@ conda install pyqt=4
 ```python
 pip install qdarkstyle
 ```
-### 运行vnpy
+
+# 运行vnpy
 
 
 从[github上](https://github.com/vnpy/vnpy)获取vnpy选择Download ZIP下载项目代码，并解压到C:\vnpy。进入到源码目录vn.trader下执行，
 
-#### 普通模式
+### 普通模式
 ```python
 python vtMain.py
 ```
 如下图所示，交易客户端运行
 
 ![image](http://note.youdao.com/yws/api/personal/file/WEB74fae154ea460c1115c268ae94c0874c?method=download&shareKey=fd07ed02cf216bae1981f997eec02320)
-#### rpc模式
+
+### rpc模式
 
 ```python
 python vtServer.py
