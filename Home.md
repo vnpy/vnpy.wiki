@@ -1,12 +1,12 @@
 ---
 
 * 安装配置
-    * Windows
-        * Python环境：Anaconda安装
-        * VS2013运行时：vcredist x86
-        * 数据库：MongoDB、RoboMongo
-        * Python库：pip安装
-        * 成功运行
+    * [Windows](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+        * [Python环境：Anaconda安装](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#Anaconda安装)
+        * [VS2013运行时：vcredist x86](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#Visual C++ Redistributable Packages for VS2015 安装)
+        * [数据库：MongoDB、RoboMongo](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#MongoDB安装与配置)
+        * [Python库：pip安装](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#pymongo安装)
+        * [成功运行](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#运行vnpy)
 
     * [Ubuntu](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
         * [环境安装](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
