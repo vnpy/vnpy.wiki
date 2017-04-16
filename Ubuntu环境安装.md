@@ -343,6 +343,12 @@ vn.trader的黑色主题(qt4)，大家可以根据自己的需要进行安装
 ```bash
 ./build.sh
 ```
+
+Note: [vn.ctp 现在(2016-04-16)移动到 vn.api 目录下](https://github.com/vnpy/vnpy/commit/0edbb3c934d9cf3ce93976582c21df42fc940e38), 因此需要进入 vnpy/vn.api/vn.ctp 目录下，运行
+```bash
+./build.sh
+```
+
 ### 3.5 验证是否编译成功
 
 进入到vnpy/vn.ctp/build/lib/目录下，先查看是否有vnctpmd.so和vnctptd.so这两个文件。如果有则用ls查看这两个文件的修改时间是否和执行build.sh的时间相吻合。
