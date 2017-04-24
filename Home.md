@@ -84,12 +84,12 @@
         * 特殊结构collections
         * 矩阵numpy、时间序列pandas
     * 设计应用的算法逻辑
-    * 开发应用的GUI界面
-        * 使用表格(TableWidget)
-        * 调整显示方式(GroupBox、TabWidget)
-        * 数据选择工具(ComboBox，SpinBox)
-        * 使用按钮调用功能
-    * 将模块加载到vn.trader中
+    * [开发应用的GUI界面](https://github.com/vnpy/vnpy/wiki/%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E7%9A%84GUI%E7%95%8C%E9%9D%A2)
+        * [使用表格TableWidget](https://github.com/vnpy/vnpy/wiki/%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E7%9A%84GUI%E7%95%8C%E9%9D%A2#使用表格TableWidget)
+        * [调整显示方式GroupBox、TabWidget](https://github.com/vnpy/vnpy/wiki/%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E7%9A%84GUI%E7%95%8C%E9%9D%A2#调整显示方式GroupBox、TabWidget)
+        * [数据选择工具ComboBox，SpinBox](https://github.com/vnpy/vnpy/wiki/%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E7%9A%84GUI%E7%95%8C%E9%9D%A2#数据选择工具ComboBox，SpinBox)
+        * [使用按钮调用功能]
+    * 将模块加载到vn.trader中(https://github.com/vnpy/vnpy/wiki/%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E7%9A%84GUI%E7%95%8C%E9%9D%A2# 使用按钮调用功能)
 
 ---
 
