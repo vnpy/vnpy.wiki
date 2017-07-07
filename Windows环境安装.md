@@ -102,7 +102,7 @@ net stop MongoDB
 
 # vcredist安装
 
-Visual C++ Redistributable Packages for VS2015
+Visual C++ Redistributable Packages for VS2013
 
 [下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=48145),选择x86和x64版本，并按照默认安装。
 
