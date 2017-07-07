@@ -104,7 +104,7 @@ net stop MongoDB
 
 Visual C++ Redistributable Packages for VS2013
 
-[下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=48145),选择x86和x64版本，并按照默认安装。
+[下载地址](https://www.microsoft.com/zh-cn/download/confirmation.aspx?id=40784),选择x86和x64版本，并按照默认安装。
 
 
 # pip安装
