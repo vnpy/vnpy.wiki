@@ -1,6 +1,6 @@
 * [首页](https://github.com/vnpy/vnpy/wiki)
 * [Windows安装配置](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
-* [Ubuntu安装配置](https://github.com/vnpy/vnpy/wiki/Ubuntu%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#2-%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+* [Ubuntu安装配置](https://github.com/vnpy/vnpy/wiki/Ubuntu环境安装)
 * [基本使用](https://github.com/vnpy/vnpy/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 * CTA策略
 * 事前风控
