@@ -2,7 +2,7 @@
 * [Windows安装配置](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
 * [Ubuntu安装配置](https://github.com/vnpy/vnpy/wiki/Ubuntu环境安装)
 * [基本使用](https://github.com/vnpy/vnpy/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
-* CTA策略
+* [CTA策略模块](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 * 事前风控
 * [行情解决方案](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 * [事件引擎](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E)
