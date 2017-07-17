@@ -1,6 +1,6 @@
 ---
 
-* 安装配置
+* [安装配置](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
     * [Windows](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
         * [Python环境：Anaconda安装](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#Anaconda安装)
         * [VS2013运行时：vcredist x86](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85#vcredist安装)
@@ -25,7 +25,7 @@
 
 ---
 
-* CTA策略
+* [CTA策略](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
     * [模块文件介绍](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
         * [每个文件的功能说明](https://github.com/vnpy/vnpy/wiki/CTA%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D#各文件功能说明)
