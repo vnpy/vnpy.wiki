@@ -6,7 +6,7 @@
 - [安装MongoDB](#安装MongoDB)
 - [安装vn.py](#安装vn.py)
 
-# 安装Anaconda
+## 安装Anaconda
 
 Anaconda是一套针对科学计算打包的Python发行版，其中包含了一系列量化交易领域的常用包，如Numpy、Pandas、IPython、Jupyter Notebook、Spyder等，也是vn.py项目在开发时所使用的Python发行版。
 
@@ -15,7 +15,7 @@ Anaconda是一套针对科学计算打包的Python发行版，其中包含了一
 安装Anaconda时，除了选择自定义安装目录外，不建议进行任何其他的特别设置。若在安装过程中出现一些异常情况（如提示Menu创建失败、某个py文件最后无法写入等），请安装vcredist 2008和2010版本后再次尝试（32位和64位版本一起安装）。
 
 
-# 安装vcredist
+## 安装vcredist
 
 Visual C++ Redistributable Packages for VS2013，简称vcredist，是使用VS2013开发的C++程序运行时所需的基础库环境。
 
@@ -24,7 +24,7 @@ vn.py项目的底层API接口封装开发时使用的编译环境为VS2013，因
 下载时请选择**vcredist_x86.exe**，并按照默认安装即可。
 
 
-# 安装MongoDB
+## 安装MongoDB
 
 MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python中使用十分方便，也是vn.py项目所使用的主要数据库，下载的地址：[MongoDB](https://www.mongodb.com/download-center#community)。
 
@@ -56,7 +56,7 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 如果看到“MongoDB服务已经启动成功”，则说明已经成功安装。
 
 
-# 安装vn.py
+## 安装vn.py
 
 从[Github上的Release页面](https://github.com/vnpy/vnpy/releases)下载最新的发行版，解压后双击install.bat自动执行安装。安装过程中会询问是否要通过conda安装talib，请输入y并回车即可。若出现http访问失败等报错，可能是因为境外网络访问的原因，建议翻墙后重试。
 
