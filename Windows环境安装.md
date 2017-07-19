@@ -52,12 +52,8 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 
 # 安装vn.py
 
-从[github上](https://github.com/vnpy/vnpy)获取vnpy选择Download ZIP下载项目代码，并解压到C:\vnpy。进入到源码目录vn.trader下执行，
-
-### 普通模式
-```python
-python vtMain.py
-```
-如下图所示，交易客户端运行
+从[Github上的Release页面](https://github.com/vnpy/vnpy/releases)下载最新的发行版，解压后双击install.bat自动执行安装。安装过程中会询问是否要通过conda安装talib，请输入y并回车即可。若出现http访问失败等报错，可能是因为境外网络访问的原因，建议翻墙后重试。
 
 ![image](http://note.youdao.com/yws/api/personal/file/WEB74fae154ea460c1115c268ae94c0874c?method=download&shareKey=fd07ed02cf216bae1981f997eec02320)
+
+安装好后，进入之前解压文件夹下的examples/VnTrader，双击VnTrader.bat，即可启动如上图中显示的VnTrader交易系统。
