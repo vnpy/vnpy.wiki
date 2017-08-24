@@ -5,7 +5,7 @@
 - [更新软件源](#更新软件源)
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
-- [配置MongoDB](# 配置MongoDB)
+- [配置MongoDB](#配置MongoDB)
 - [安装vn.py](#安装vn.py)
 - [运行VnTrader](#运行VnTrader)
 
