@@ -1,164 +1,72 @@
 **作者：明心**
 
-一般来说，交易策略的思路主要来源于两个方向：第一、实盘中的交易经验总结；第二、数据挖掘、统计分析得到的规律。当然两者也可以结合使用，例如现在流行的深度学习。那有了思路如何做具体的开发呢？我们从以下几个方面介绍：
-- 策略模板CtaTemplate介绍
-- 委托类型
-- 时间序列数据结构
-- 使用talib中的技术指标
+**目录**
+- [策略模板](#策略模板)
+- [委托类型](#委托类型)
+- [时间序列](#时间序列)
+- [技术指标](#技术指标)
 
----
+## 策略模板
 
-## 一、策略模板CtaTemplate介绍
-策略模板是具体交易策略的基础，一般把大部分策略都用到的方法和公共变量放到策略模板里（如：账户权益风险控制、交易合约撤单次数），而具体策略继承该策略模板，进而增加个性方法和变量（如：入场价格、止损止盈）。一般我个人喜欢在最基础模板上，按照交易策略的类型衍生出交易类型模板（如：CTA、套利、对冲等），具体交易策略继承衍生的交易类型模板进行开发。
+一般来说，交易策略的思路主要来源于两个方向：第一、实盘中的交易经验总结；第二、数据挖掘、统计分析得到的规律。当然两者也可以结合使用，例如现在流行的深度学习。
 
-Where is CtaTemplate：vn.trader\ctaAlgo\ctaTemplate.py
+策略模板是具体交易策略的基础，一般把大部分策略都用到的方法和公共变量放到策略模板里，而具体策略继承该策略模板，进而增加个性方法和变量（如：入场价格、止损止盈）。一般我个人喜欢在最基础模板上，按照交易策略的类型衍生出交易类型模板（如：CTA、套利、对冲等），具体交易策略继承衍生的交易类型模板进行开发。
 
-在介绍具体函数之前先看一个问题帖子，传送门：[点我](http://www.vnpie.com/forum.php?mod=viewthread&tid=43&extra=page%3D17/)
+**一个常见的错误**
 
-我通俗易懂的总结一下：在__init__之上定义的这些变量在该类第二个实例初始化的时候（第一个实例已经在运行），它接力了第一个实例初始化后的变量，两个实例之间相互影响（可以理解为共享变量）。
+在介绍具体的模板函数之前先看一个常见的错误，传送门：[点我](http://www.vnpie.com/forum.php?mod=viewthread&tid=43&extra=page%3D17/)
 
-为了解决这个问题，找到以下代码片段
+我通俗易懂的总结一下：Python中的对象分为可变对象（如dict、list等数据容器）以及不可变对象（如str、int等数据类型），在__init__之上定义的可变对象变量在实例初始化的时候会直接指向该类的同名变量，导致多个实例间共享了同一个数据容器，也就会导致各种诡异的出错情况。
 
-```
-########################################################################
-class CtaTemplate(object):
-    """CTA策略模板"""
-    
-    # 策略类的名称和作者
-    className = 'CtaTemplate'
-    author = EMPTY_UNICODE
-    
-    # MongoDB数据库的名称，K线数据库默认为1分钟
-    tickDbName = TICK_DB_NAME
-    barDbName = MINUTE_DB_NAME
-    
-    # 策略的基本参数
-    name = EMPTY_UNICODE           # 策略实例名称
-    vtSymbol = EMPTY_STRING        # 交易的合约vt系统代码    
-    productClass = EMPTY_STRING    # 产品类型（只有IB接口需要）
-    currency = EMPTY_STRING        # 货币（只有IB接口需要）
-    
-    # 策略的基本变量，由引擎管理
-    inited = False                 # 是否进行了初始化
-    trading = False                # 是否启动交易，由引擎管理
-    pos = 0                        # 持仓情况
-    
-    # 参数列表，保存了参数的名称
-    paramList = ['name',
-                 'className',
-                 'author',
-                 'vtSymbol']
-    
-    # 变量列表，保存了变量的名称
-    varList = ['inited',
-               'trading',
-               'pos']
+为了解决这个问题，请将所有可变变量的定义（尤其是list、dict等数据容器），放到__int__函数中（不要放在类的成员定义中）。
 
-    #----------------------------------------------------------------------
-    def __init__(self, ctaEngine, setting):
-        """Constructor"""
-        self.ctaEngine = ctaEngine
-
-        # 设置策略的参数
-        if setting:
-            d = self.__dict__
-            for key in self.paramList:
-                if key in setting:
-                    d[key] = setting[key]
-```
-替换为
+错误用法：
 
 ```
 ########################################################################
-class CtaTemplate(object):
+class TestStrategy(CtaTemplate):
     """CTA策略模板"""
+    ...
+
+    # 这里定义的变量是类成员，方便引擎在创建策略对象前了解一些信息
+
+    barList = []    # 若基于TestStrategy类创建多个策略对象，他们的barList都会指向同一个列表，导致出错
+    lastPrice = 0   # 数字(int、float)在Python中属于不可变对象，因此每个策略的lastPrice互不影响
 
     #----------------------------------------------------------------------
     def __init__(self, ctaEngine, setting):
-        """Constructor"""
-        self.ctaEngine = ctaEngine
-
-        # 策略类的名称和作者
-        self.className = 'CtaTemplate'
-        self.author = EMPTY_UNICODE
-
-        # MongoDB数据库的名称，K线数据库默认为1分钟
-        self.tickDbName = TICK_DB_NAME
-        self.barDbName = MINUTE_DB_NAME
-
-        # 策略的基本参数
-        self.name = EMPTY_UNICODE  # 策略实例名称
-        self.vtSymbol = EMPTY_STRING  # 交易的合约vt系统代码    
-        self.productClass = EMPTY_STRING  # 产品类型（只有IB接口需要）
-        self.currency = EMPTY_STRING  # 货币（只有IB接口需要）
-
-        # 策略的基本变量，由引擎管理
-        self.inited = False  # 是否进行了初始化
-        self.trading = False  # 是否启动交易，由引擎管理
-        self.pos = 0  # 持仓情况
-
-        # 参数列表，保存了参数的名称
-        self.paramList = ['name',
-                     'className',
-                     'author',
-                     'vtSymbol']
-
-        # 变量列表，保存了变量的名称
-        self.varList = ['inited',
-                   'trading',
-                   'pos']
-        
-        # 设置策略的参数
-        if setting:
-            d = self.__dict__
-            for key in self.paramList:
-                if key in setting:
-                    d[key] = setting[key]
+      super(TestStrategy, self).__init__(ctaEngine, setting)
 ```
 
-解决了这个问题后，我们来了解一下CtaTemplate
-
-
-- import
+正确用法：
 
 ```
-from ctaBase import *
-from vtConstant import *
+########################################################################
+class TestStrategy(CtaTemplate):
+    """CTA策略模板"""
+    ...
+
+    # 这里定义的变量是类成员，方便引擎在创建策略对象前了解一些信息
+
+    barList = []    # 若基于TestStrategy类创建多个策略对象，他们的barList都会指向同一个列表，导致出错
+    lastPrice = 0   # 数字(int、float)在Python中属于不可变对象，因此每个策略的lastPrice互不影响
+
+    #----------------------------------------------------------------------
+    def __init__(self, ctaEngine, setting):
+      super(TestStrategy, self).__init__(ctaEngine, setting)
+
+      # 这里定义的变量是对象创建后自身独有的成员
+
+      self.barList = []   # 在这里对barList重新初始化，指向一个新建的独立列表
 ```
-ctaBase 位于vn.trader\ctaAlgo目录下（与CtaTemplate同目录）。该文件定义了些策略中会用的常量：交易方向、停止单状态、数据库的名称、及引擎的标识，另外定义了3个类：
 
-*StopOrder*
+**定义成员变量**
 
-相当于一般软件上本地的止损止盈单。当StopOrder中合约（vtSymbol）的tick数据更新时，CtaEngine会将满足条件的StopOrder转为交易指令发出。
-
-*CtaBarData*
-
-相当于一般行情软件上的K线图（1根K线），只是在策略中更新数据，保存在内存中而不显示出来。满足基于K线的策略需求（一般onBar触发）。
-
-*CtaTickData*
-
-同CtaBarData类似，只是他是每个tick数据（等长时间交易数据的切片）。满足基于最新价格、最高价格及最低价格（这两个价格需要结合CtaBarData数据使用）的策略需求（一般onTick触发）。
-
-vtConstant 位于vn.trader目录下
-主要定义一些常量，具体的我就不一一列举了，大家打开就很清楚了。
-
-> PS： 由于trader目前把各级地址都注册了，所以这里直接
->```
->from ctaBase import *
->```
->一般只注册根目录，从根目录下开始import，以上就要写成
->```
->from ctaAlgo.ctaBase import *
->```
->这里简单说明一下，遇到文件路径不对，按照上面两种方法处理
-
-- __init__(self, ctaEngine, setting) 
-
-'__init__'这个函数前后都有两个下划线。传入ctaEngine实例和setting配置初始化。初始化时定义了一些变量，其中有3个这里介绍一下：
+上面已经提到了类成员变量的定义，这里主要介绍两个特殊的列表paramList和varList。
 
 ```
 # 参数列表，保存了参数的名称
-        self.paramList = ['name',
+        paramList = ['name',
                      'className',
                      'author',
                      'vtSymbol']
@@ -167,26 +75,34 @@ vtConstant 位于vn.trader目录下
 
 ```
 # 变量列表，保存了变量的名称
-        self.varList = ['inited',
+        varList = ['inited',
                    'trading',
                    'pos']
 ```
 和前面一个变量类似，但这个是变量列表，区别主要在于，该列表中变量主要记录策略交易过程中的一些状态，当然你可以根据需要拓展，设置把这些变量放在参数列表里（但建议不要这么做）。
 
 
+**加载常量**
+
 ```
-# 设置策略的参数
-        if setting:
-            d = self.__dict__
-            for key in self.paramList:
-                if key in setting:
-                    d[key] = setting[key]
+from vnpy.trader.vtConstant import *
+from vnpy.trader.app.ctaStrategy.ctaBase import *
 ```
-批量读取配置文件中保存的参数进行初始化。
+
+ctaBase中定义了些CTA策略开发中会用的常量：交易方向、停止单状态、数据库的名称、及引擎的标识等。
+
+vtConstant 位于vn.trader目录下，定义了一些整个VnTrader中通用的常量，具体的我就不一一列举了，大家打开就很清楚了。
+
+
+**构造函数**
+
+\__init__是策略对象在创建时会被首先调用的构造函数，这个函数前后都有两个下划线，传入ctaEngine实例和setting参数配置字典来创建策略策略的初始数据状态。
+
+**回调函数**
 
 - onInit
 
-在创建实例后如有需要还可以用该方法进一步的初始化
+在创建实例后如有需要还可以用该方法进一步的初始化，例如加载历史数据计算策略变量状态。
 
 - onStart
 
@@ -198,12 +114,11 @@ vtConstant 位于vn.trader目录下
 
 - onTick(self, tick)
 
-当最新tick数据更新时，做一些计算，信号触发，当然也可以做撤单（一般不建议这么做）。收盘后一段时间后和开盘前一段时间前（一般15分钟）之间的这段时间会有垃圾数据（至少CTP是这样），建议登出账户或在策略或者引擎里自行处理。tick为实例，获取属性请使用对象方法，如，'tick.lastPrice'，下面order,trade,bar皆如此。
+当最新tick数据更新时，做一些计算，信号触发，当然也可以做撤单（一般不建议这么做）。收盘后一段时间后和开盘前一段时间前（一般15分钟）之间的这段时间会有垃圾数据（至少CTP是这样），建议登出账户或在策略或者引擎里自行处理。tick为实例，获取属性请使用对象方法，如，'tick.lastPrice'，下面order、trade、bar皆如此。
 
 - onOrder(self, order)
 
-当发出单子后，就会收到单子状态的数据，无论是否成交。
-可以根据回报的信息来进行撤单追单等处理。
+当发出单子后，就会收到单子状态的数据，无论是否成交，可以根据回报的信息来进行撤单追单等处理。
 
 - onTrade(self, trade)
 
@@ -212,6 +127,8 @@ vtConstant 位于vn.trader目录下
 - onBar(self, bar)
 
 一般该方法在onTick里被调用，当满足生成新K线的时候，触发该方法，进而触发基于K线的策略。
+
+**主动函数**
 
 - buy(self, price, volume, stop=False)
 
@@ -239,13 +156,12 @@ vtConstant 位于vn.trader目录下
             if stop:
                 vtOrderID = self.ctaEngine.sendStopOrder(self.vtSymbol, orderType, price, volume, self)
             else:
-                vtOrderID = self.ctaEngine.sendOrder(self.vtSymbol, orderType, price, volume, self) 
+                vtOrderID = self.ctaEngine.sendOrder(self.vtSymbol, orderType, price, volume, self)
             return vtOrderID
         else:
             # 交易停止时发单返回空字符串
-            return '' 
+            return ''
 ```
-
 
 前面buy,sell等方法就是对这个方法的二次封装，在这个方法里区别对待本地止损止赢单和直接发交易柜台的单子。一般用的较少。
 
@@ -257,13 +173,12 @@ vtConstant 位于vn.trader目录下
         # 如果发单号为空字符串，则不进行后续操作
         if not vtOrderID:
             return
-        
+
         if STOPORDERPREFIX in vtOrderID:
             self.ctaEngine.cancelStopOrder(vtOrderID)
         else:
             self.ctaEngine.cancelOrder(vtOrderID)
 ```
-
 
 根据发单编号进行撤单，该方法根据vtOrderID来判断撤本地单子还是交易所排队的单子
 
@@ -301,10 +216,9 @@ vtConstant 位于vn.trader目录下
 
 区分引擎，满足不同情况的处理
 
----
 
+## 委托类型
 
-## 二、委托类型
 委托类型在vnpy中默认支持的有两种：limitOrder和stopOrder。其中，利用limitOrder还可以实现市价单的效果。当然，也可以根据需要拓展交易所的市价单、FOK及FAK等指令。这里主要介绍默认支持的两种指令。
 
 - limitOrder
@@ -349,10 +263,10 @@ self.buy(upLimit,1)
 self.short(downLimit,1)
 ```
 
----
 
-## 三、时间序列数据结构
-为了计算各种指标方便，这里介绍利用numpyArray构建动态数组
+## 时间序列
+
+为了计算各种指标方便，这里介绍利用numpy的Array构建动态数组
 先创建一个'dynamicArray.py'文件：
 
 - import numpy
@@ -418,7 +332,7 @@ def MA(self,m = None):
         return self._data.mean()
     else:
         return self._data[0-m:].mean()
-    
+
 #----------------------------------------------------------------------
 def STDDEV(self,m = None):
     """标准差"""
@@ -484,7 +398,7 @@ class DynamicArray(object):
             return self._data.mean()
         else:
             return self._data[0-m:].mean()
-        
+
     #----------------------------------------------------------------------
     def STDDEV(self,m = None):
         """标准差"""
@@ -496,6 +410,7 @@ class DynamicArray(object):
 
 
 ```
+
 - 举例
 > 策略逻辑：连续两根Bar收阳，以最新价格价买入1手
 
@@ -548,7 +463,7 @@ if self.close[-1] >self.close[-2] and self.close[-2] >self.close[-3]:
 
 拓展为多周期
 
-按照close数据的方法，新建一个数据，如 
+按照close数据的方法，新建一个数据，如
 
 ```
 self.maxLength_2 = 15
@@ -565,12 +480,15 @@ if self.close[-1] > self.close_15[-1]:
     pass
 ```
 
----
 
-## 四、使用talib中的技术指标
+## 技术指标
+
 在开发CTA策略的时候可能会用到一些经典指标，这里简单介绍一下talib。
+
 - 安装
+
 群主写的很好，传送门[点我](http://www.vnpy.org/talib-tutorial.html)
+
 - 使用
 
 ```
@@ -590,6 +508,5 @@ if self.pos == 0:
         pass
 
 ```
-具体的指标及参数请参考talib函数说明（群里共享文件里有）。
 
-
+具体的指标及参数请参考talib函数说明。
