@@ -1,3 +1,6 @@
+最近在更新文档，该目录暂时有些不适用，请直接使用右侧的目录。
+
+
 ---
 
 * [安装配置](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
