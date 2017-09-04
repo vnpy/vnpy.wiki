@@ -9,7 +9,7 @@
     * [策略回测](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B)
     * [策略实盘](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98)
 
-* [行情解决方案](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+
 * [事件引擎](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E)
 
 * [RPC](https://github.com/vnpy/vnpy/wiki/RPC)
