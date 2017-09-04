@@ -1,8 +1,11 @@
 * [首页](https://github.com/vnpy/vnpy/wiki)
+
 * [环境安装](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
     * [Windows](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
     * [Ubuntu](https://github.com/vnpy/vnpy/wiki/Ubuntu环境安装)
+
 * [VnTrader基本使用](https://github.com/vnpy/vnpy/wiki/VnTrader%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
+
 * [CTA策略模块](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
     * [文件介绍](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
     * [策略开发](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E7%AD%96%E7%95%A5%E5%BC%80%E5%8F%91)
@@ -11,9 +14,21 @@
 
 * [行情记录模块](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%AE%B0%E5%BD%95%E6%A8%A1%E5%9D%97)
 
+* 数据解决方案
+    * 上海中期
+    * 天勤数据
+
 * [事件引擎](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E)
+
+* [应用模块开发](https://github.com/vnpy/vnpy/wiki/%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9D%97%E5%BC%80%E5%8F%91GUI%E7%95%8C%E9%9D%A2)
+    * 设计思路
+    * 数据结构
+    * 算法逻辑
+    * [GUI界面](https://github.com/vnpy/vnpy/wiki/%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9D%97%E5%BC%80%E5%8F%91GUI%E7%95%8C%E9%9D%A2)
 
 * [RPC](https://github.com/vnpy/vnpy/wiki/RPC)
 
 * [接口封装](https://github.com/vnpy/vnpy/wiki/IB-API)
+    * CTP API
     * [IB API](https://github.com/vnpy/vnpy/wiki/IB-API)
+    * 其他API
