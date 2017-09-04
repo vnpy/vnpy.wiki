@@ -1,14 +1,30 @@
 **作者：吴咸樾**
 
-# API的工作原理
+**目录**
+
+- [背景介绍](#背景介绍)
+- [IB API的特点](#IB API的特点)
+- [基本配置](#基本配置)
+- [建立连接](#建立连接)
+- [合约](#合约)
+- [订单](#订单)
+- [行情](#行情)
+- [Python封装的结构设计](#Python封装的结构设计)
+- [Python封装的函数实现](#Python封装的函数实现)
+- [ibGateway.py介绍](#ibGateway.py介绍)
+- [参考文献](#参考文献)
+
 
 ## 背景介绍
+
 IB API能成为许多量化平台的首选对接通道，不外乎一个原因：Created by traders, for traders。 公司创始人Thomas Peterffy的传奇背景就不多介绍了，关键在于IB背后的高频交易公司TimberHill，有这么一家市场上顶尖的玩家在为公司经纪相关的业务提供建议和各种技术支持，IB才可能同时给客户提供：
+
 * 提供强到变态的交易平台TWS
 * 多到变态的全球产品覆盖
 * 低到变态的交易费用
 
 以上三点能做得比IB好的不能说没有，但是三点同时都能和IB竞争的似乎就不多见了：
+
 * 高盛之类的投行太过高大上，不够亲民
 * E*Trade之类的零售经纪商，费用较贵的同时，交易软件的功能还十分有限
 * FXCM之类的外汇公司，经常留点头寸不对冲跟客户对赌，点差还特别高
@@ -24,6 +40,7 @@ IB API能成为许多量化平台的首选对接通道，不外乎一个原因�
 4. IB API里回调函数（负责向用户的程序中推送数据）的工作线程需要用户自行创建和管理（国内几乎所有的API都是内部实现的），提供了极大的灵活性（比如用户可以使用类似协程的模式轻松实现一个线程同时管理8个API连接的推送），但是由于官方文档和Demo的缺失导致用户上手困难。
 
 ## 基本配置
+
 ### TWS & IB网关
 The Trader Workstation (TWS)是IB提供的交易平台软件，它支持全世界100多个市场的股票，期权，期货，外汇，债券，基金的交易，功能十分强大。而IB网关作为TWS的替代品更为小巧，但是从TWS API的角度看，两者并无差别：都是作为建立Socket连接的服务器。由于IB网关没有复杂的图形界面，能够提供比TWS更高的交易性能。
 
@@ -61,16 +78,16 @@ IB提供官方API开发的SDK，[下载地址](http://interactivebrokers.github.
 ### IB API 工作流程
 以下是一个API的大体工作顺序：
 1. 继承EWrapper并实现回调函数
-``` cpp
+```cpp
 //步骤1
 
 class IbWrapper : public EWrapper
 {
 private:
-	VnIbApi *api;
+	VnIbApi \*api;
 
 public:
-	IbWrapper(VnIbApi *api)
+	IbWrapper(VnIbApi \*api)
 	{
 		this->api = api;
 	};
@@ -84,25 +101,26 @@ public:
 
 ......
 ```
+
 2. 创建EWrapper对象wrapper
 3. 创建EReaderSignal对象signal
 4. 创建EClientSocket对象client，传入wrapper和client的对象指针作为构造参数
 
-``` cpp
+```cpp
 //步骤2、3、4
 
 class VnIbApi
 {
 private:
-	//EClientSocket *client;
-	IbWrapper *wrapper;
+	//EClientSocket \*client;
+	IbWrapper \*wrapper;
 	EReaderOSSignal signal;
-	EReader *reader;
+	EReader \*reader;
 
-	thread *worker;
+	thread \*worker;
 
 public:
-	EClientSocket *client;
+	EClientSocket \*client;
 
 	VnIbApi()
 	{
@@ -113,13 +131,13 @@ public:
 
 ......
 ```
+
 5. 调用client的eConnect方法，连接TWS程序
 6. 连接成功后，创建EReader对象reader，传入client和signal的对象指针作为构造函数
 7. 调用reader的start方法，启动reader中的socket端口数据监听线程
 
-``` cpp
+```cpp
 //步骤5、6、7
-
 bool VnIbApi::eConnect(string host, int port, int clientId, bool extraAuth)
 {
 	bool r = this->client->eConnect(host.c_str(), port, clientId, extraAuth);
@@ -159,6 +177,7 @@ void VnIbApi::run()
 
 
 ## 建立连接
+
 通过IBApi.EClientSocket.eConnect函数可以在API客户端应用与TWS间建立TCP连接。TWS可被看作是一个服务器主动地监听发向给定端口的连接请求。对于一个客户ID，TWS可以同时最多建立32个客户端应用。
 
 在默认情况下，每次建立连接都需要在TWS窗口中确认，TWS支持自动接受信任IP地址或本地连接，设置方法如下图：
@@ -167,6 +186,7 @@ void VnIbApi::run()
 当Soket连接建立完成后，客户端和TWS就可以开始交换信息。API连接支持异步和同步两种连接请求。如果采用异步方式，客户端需要收到TWS的确认后才能尝试发送信息。
 
 ## 合约
+
 IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息的请求（如获取市场行情，下单等）发送给TWS，系统会自动匹配一个唯一的合约。如果不能找到唯一的合约，TWS会返回错误信息。
 
 ### Contract Details获取
@@ -174,14 +194,17 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
 
 ### 基本合约
 * 外汇
-    ``` cpp
+
+    ```cpp
     Contract contract;
     contract.symbol = "EUR";
     contract.secType = "CASH";
     contract.currency = "GBP";
     contract.exchange = "IDEALPRO";
     ```
+
 * 股票
+
     ``` cpp
     Contract contract;
     contract.symbol = "IBKR";
@@ -190,8 +213,10 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
     //In the API side, NASDAQ is always defined as ISLAND
     contract.exchange = "ISLAND";
     ```
+
     对于某些Smart-Routed股票合约，可能会有相同的股票代码，货币和交易所，这时需要特别给出primary exchange字段的信息，具体如下：
-    ``` cpp
+
+    ```cpp
     Contract contract;
     contract.symbol = "MSFT";
     contract.secType = "STK";
@@ -200,8 +225,11 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
     //Specify the Primary Exchange attribute to avoid contract ambiguity
     contract.primaryExchange = "ISLAND";
     ```
+
     或者直接在exchange字段中写入“Exchange:PrimaryExchange”的形式，比如，“SMART:NASDAQ”。
+
 * 指数
+
     ``` cpp
     Contract contract;
     contract.symbol = "DAX";
@@ -210,7 +238,7 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
     contract.exchange = "DTB";
     ```
 * 期货
-    
+
     期货合约需要给出到期日期和标的物的代码。
     ``` cpp
     Contract contract;
@@ -220,6 +248,7 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
     contract.currency = "USD";
     contract.lastTradeDateOrContractMonth = "201612";
     ```
+
 * 期权
     ``` cpp
     Contract contract;
@@ -232,11 +261,12 @@ IBApi.Contract对象可表示所有交易工具。每当一个需要合约信息
     contract.right = "C";
     contract.multiplier = "100";
     ```
-    
+
 ## 订单
-IB API支持市价单，限价单等近30种基本订单和对冲，条件单和算法下单等高级订单。
+IB API支持市价单，限价单等近30种基本订单和对冲、条件单和算法下单等高级订单。
 
 ### 订单管理
+
 * 下单
 
 在下单之前，需要获取下一个有效识别号（the Next Valid Identifier）。它需要调用主动函数IBApi.EClient.reqIds，并返回给 IBApi.EWrapper.nextValidId。当只有一个客户端连接到TWS时，不需要每次下单都获取下一个有效识别号，而是在之前号码上加一即可，但是如果有多个客户端连接到同一个TWS帐户，则不能这样。
@@ -276,16 +306,16 @@ void TestCppClient::commissionReport( const CommissionReport& commissionReport) 
 
 如果需要，可以调用IBApi.EClient.reqExecutions方法获取成交和佣金信息。IBApi.ExecutionFilter 需要作为reqExecutions的输入参数，提供订单匹配标准。当所有的成交订单信息都发送完毕，IBApi.EWrapper.execDetailsEnd将会被触发。
 
-``` cpp
+```cpp
 class TestCppClient : public EWrapper
 {
 ...
 void TestCppClient::execDetailsEnd( int reqId) {
     printf( "ExecDetailsEnd. %d\n", reqId);
 }
-``` 
+```
 
-## 行情数据
+## 行情
 
 用IB API可以获取以下几种行情数据：
 1. Top Market Data (Level I)
@@ -304,9 +334,9 @@ void TestCppClient::execDetailsEnd( int reqId) {
 
 首先，IB API给出的行情数据并不是真实的tick-by-tick的价格变动，而是按某个频率的市场快照。不同的品种会略有不同：
 
-| 品种     | 频率  | 
+| 品种     | 频率  |
 | ---------|-------|
-| 默认     | 250 ms| 
+| 默认     | 250 ms|
 | 美国期权 | 100 ms|
 |外汇      | 5 ms  |
 
@@ -390,30 +420,28 @@ void TestCppClient::historicalData(TickerId reqId, const std::string& date, doub
     printf( "HistoricalData. ReqId: %ld - Date: %s, Open: %g, High: %g, Low: %g, Close: %g, Volume: %d, Count: %d, WAP: %g, HasGaps: %d\n", reqId, date.c_str(), open, high, low, close, volume, barCount, WAP, hasGaps);
 }
 ...
-void TestCppClient::historicalDataEnd(int reqId, std::string startDateStr, std::string endDateStr) { 
+void TestCppClient::historicalDataEnd(int reqId, std::string startDateStr, std::string endDateStr) {
     std::cout << "HistoricalDataEnd. ReqId: " << reqId << " - Start Date: " << startDateStr << ", End Date: " << endDateStr << std::endl;   
 }
 ```
 
-### Real Time Bars 
+### Real Time Bars
 
 可用IBApi.EClient.reqRealTimeBars函数请求实时K线数据，不过数据的粒度只能是5秒，即每5秒种发送一次OHLC值。数据接收和订阅撤销分别调用IBApi.EWrapper.realtimeBar和IBApi.EClient.cancelRealTimeBars函数。
 
-# 封装设计
-
-## Python API的结构设计
+## Python封装的结构设计
 ```cpp
 class VnIbApi
 {
 private:
-	IbWrapper *wrapper;
+	IbWrapper \*wrapper;
 	EReaderOSSignal signal;
-	EReader *reader;
+	EReader \*reader;
 
-	thread *worker;
+	thread \*worker;
 
 public:
-	EClientSocket *client;
+	EClientSocket \*client;
 
 	VnIbApi()
 	{
@@ -445,7 +473,7 @@ public:
 	const std::string& genericTicks, bool snapshot, const TagValueListSPtr& mktDataOptions);
 	...
 ```
-	
+
 ### 封装中的类和函数
 
 * 封装后的Python API取名为VnIbApi，另外将原生API中的EWrapper类封装成IbWrapper，里面包含所有回调函数的封装；
@@ -466,7 +494,7 @@ public:
 3. 封装后的回调函数被触发，它负责将原生回调函数中的数据做一层包装处理，然后再推送到Python环境中；
 4. 具体对数据的操作需要用户在Python环境中实现；
 
-## Python API的函数实现
+## Python封装的函数实现
 
 下面仍然以行情获取为例，说明Python API的函数实现。
 
@@ -566,7 +594,7 @@ class IbGateway(VtGateway):
         if not self.connected:
             self.subscribeReqDict[subscribeReq.symbol] = subscribeReq
             return
-        
+
         contract = Contract()
         contract.localSymbol = str(subscribeReq.symbol)
         contract.exchange = exchangeMap.get(subscribeReq.exchange, '')
@@ -579,7 +607,7 @@ class IbGateway(VtGateway):
         # 获取合约详细信息
         self.tickerId += 1
         self.api.reqContractDetails(self.tickerId, contract)        
-        
+
         # 创建合约对象并保存到字典中
         ct = VtContractData()
         ct.gatewayName = self.gatewayName
@@ -588,11 +616,11 @@ class IbGateway(VtGateway):
         ct.vtSymbol = '.'.join([ct.symbol, ct.exchange])
         ct.productClass = subscribeReq.productClass
         self.contractDict[ct.vtSymbol] = ct
-        
+
         # 订阅行情
         self.tickerId += 1   
         self.api.reqMktData(self.tickerId, contract, '', False, TagValueList())
-        
+
         # 创建Tick对象并保存到字典中
         tick = VtTickData()
         tick.symbol = subscribeReq.symbol
@@ -615,30 +643,30 @@ class IbWrapper(IbApi):
             tick = self.tickDict[tickerId]
             key = tickFieldMap[field]
             tick.__setattr__(key, price)
-            
+
             # IB的外汇行情没有成交价和时间，通过本地计算生成，同时立即推送
             if self.tickProductDict[tickerId] == PRODUCT_FOREX:
                 tick.lastPrice = (tick.bidPrice1 + tick.askPrice1) / 2
                 dt = datetime.now()
                 tick.time = dt.strftime('%H:%M:%S.%f')
                 tick.date = dt.strftime('%Y%m%d')
-            
+
                 # 行情数据更新
                 newtick = copy(tick)
                 self.gateway.onTick(newtick)
         else:
             print field
-            
+
     def contractDetails(self, reqId, contractDetails):
         """合约查询回报"""
         symbol = contractDetails.summary.localSymbol
         exchange = exchangeMapReverse.get(contractDetails.summary.exchange, EXCHANGE_UNKNOWN)
         vtSymbol = '.'.join([symbol, exchange])
         ct = self.contractDict.get(vtSymbol, None)
-        
+
         if not ct:
             return
-        
+
         ct.name = contractDetails.longName.decode('UTF-8')
         ct.priceTick = contractDetails.minTick        
 
@@ -651,11 +679,3 @@ IbGateway类里定义了subscribe函数，用于合约行情的订阅。该函�
 ## 参考文献
 1. [TWS API v9.72+: Trader Workstation API](http://interactivebrokers.github.io/tws-api/index.html#gsc.tab=0)
 2. [如何学习盈透 api 的开发？，知乎](https://www.zhihu.com/question/50327561)
- 
-
-
-
-
-
-
-    
