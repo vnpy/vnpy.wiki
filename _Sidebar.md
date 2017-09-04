@@ -15,3 +15,5 @@
 
 * [RPC](https://github.com/vnpy/vnpy/wiki/RPC)
 
+* [接口封装](https://github.com/vnpy/vnpy/wiki/IB-API)
+    * [IB API](https://github.com/vnpy/vnpy/wiki/IB-API)
