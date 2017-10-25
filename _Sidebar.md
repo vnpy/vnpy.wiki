@@ -14,7 +14,7 @@
 
 * [行情记录模块](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%AE%B0%E5%BD%95%E6%A8%A1%E5%9D%97)
 
-* 数据解决方案
+* [数据解决方案](https://github.com/vnpy/vnpy/wiki/%E6%95%B0%E6%8D%AE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
     * 上海中期
     * 天勤数据
 
