@@ -20,7 +20,7 @@ VnTrader对接了目前vn.py项目中所有的交易API，包括期货、股票�
 
 打开examples/VnTrader目录下的CTP_connect.json文件，如下图所示：
 
-![账号信息](http://note.youdao.com/yws/public/resource/af33e5203c2b0c623054e1e8c5a14ac3/xmlnote/35E81FF3938A4014B14BA7453912DAC5/1570)
+![账号信息](https://app.yinxiang.com/shard/s14/nl/18349046/897b89bc-1807-4531-8786-b9d199880917/res/225289d9-2a89-4249-879c-309535b7632e/2.png?resizeSmall&width=832)
 
 需要填写的字段说明如下：
 
