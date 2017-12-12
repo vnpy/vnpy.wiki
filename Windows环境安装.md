@@ -56,6 +56,21 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 
 如果看到“MongoDB服务已经启动成功”，则说明已经成功安装。
 
+## windows 2012 的安装步骤
+ 创建目录同上面的1.2 步骤
+
+3.    注册为windows服务
+
+打开win + r，打开cmd命令，输入以下内容
+mongod -install -serviceName MongoDB -serviceDisplayName MongoDB -logpath C:\MongoDB\data\log\mongod.log -dbpath C:\MongoDB\data\db -directoryperdb
+
+这里的目录要与数据库配置文件mongod.cfg内的信息保持一致。
+
+这样win+R， 输入services.msc中就可以看到MongoDB服务了，可以在这里打开或停止服务。 也可以选择cmd命令行使用net start MongoDB和net stop MongoDB。
+ 
+**重点**：如果注册服务时有任何路径上的错误，就会报错，出现“服务没有响应控制功能”错误
+
+
 
 ## 安装vn.py
 
@@ -64,3 +79,14 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 ![image](http://note.youdao.com/yws/api/personal/file/WEB74fae154ea460c1115c268ae94c0874c?method=download&shareKey=fd07ed02cf216bae1981f997eec02320)
 
 安装好后，进入之前解压文件夹下的examples/VnTrader，双击VnTrader.bat，即可启动如上图中显示的VnTrader交易系统。
+
+
+## 阿里云服务器win2012安装vnpy
+
+   1. 下载vnpy发行版，同上。
+   2. 解压，vnpy-1.7.2文件夹放置在根目录下；
+   3. 打开anaconda prompt，进入vnpy目录， 运行install.bat
+   4. 完毕，进入C:\vnpy-1.7.2\examples\VnTrader目录，python run.py,按照报错提示安装缺少的模块，（pip install future;pip install snappy;等等）；
+   5. python run.py, 成功看到界面。
+   
+
