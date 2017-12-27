@@ -109,8 +109,10 @@ source ~/.bashrc
 执行如下两行命令分别安装应用软件和pip的库
 
 ```bash
-sudo apt-get install mongodb libboost-all-dev cmake git
+sudo apt-get install mongodb libboost-all-dev cmake git libsnappy-dev 
+pip install python-snappy
 ```
+原因请看 https://github.com/vnpy/vnpy/issues/639
 
 ## 配置MongoDB
 
