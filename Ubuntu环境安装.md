@@ -25,8 +25,6 @@
 
 > 引用官方安装教程：[点击查看](https://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
 
-这里简单讲一下Ubuntu的引导，分为**传统引导**和**UEFI引导**，不解释细节，从现在的硬件发展趋势来看建议用UEFI引导，而且操作起来非常的简单。把下载下来的ISO文件全部解压到Fat32分区的U盘中，从U盘启动即可，这样安装下来就默认是UEFI引导。
-
 ## 更新软件源
 
 **apt源**
@@ -112,7 +110,7 @@ source ~/.bashrc
 sudo apt-get install mongodb libboost-all-dev cmake git libsnappy-dev 
 pip install python-snappy
 ```
-原因请看 https://github.com/vnpy/vnpy/issues/639
+最后两个包的原因请看 https://github.com/vnpy/vnpy/issues/639
 
 ## 配置MongoDB
 
@@ -151,7 +149,7 @@ MongoDB客户端方面推荐使用Robomongo，下载[官方压缩包](https://ro
 bash install.sh
 ```
 
-该脚本会自动安装vn.py的相关依赖库。
+该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助
 
 
 ## 运行VnTrader
