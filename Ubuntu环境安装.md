@@ -5,7 +5,7 @@
 - [更新软件源](#更新软件源)
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
-- [配置MongoDB](#配置MongoDB)
+- [安装和配置MongoDB](#安装和配置MongoDB)
 - [安装vn.py](#安装vn.py)
 - [运行VnTrader](#运行VnTrader)
 
@@ -113,7 +113,13 @@ pip install python-snappy
 ```
 最后两个包的原因请看 https://github.com/vnpy/vnpy/issues/639
 
-## 配置MongoDB
+## 安装和配置MongoDB
+
+安装MongoDB
+
+```bash
+sudo apt-get install mongodb
+```
 
 经过测试发现在ubuntu16.04 LTS下安装MongoDB后默认就安装为了自启动的系统服务。
 
