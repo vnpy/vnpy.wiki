@@ -108,6 +108,7 @@ source ~/.bashrc
 
 ```bash
 sudo apt-get install mongodb libboost-all-dev cmake git libsnappy-dev 
+sudo apt-get install libsnappy-dev
 pip install python-snappy
 ```
 最后两个包的原因请看 https://github.com/vnpy/vnpy/issues/639
