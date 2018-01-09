@@ -108,9 +108,12 @@ source ~/.bashrc
 执行如下两行命令分别安装应用软件和pip的库
 
 ```bash
-sudo apt-get install mongodb libboost-all-dev cmake git libsnappy-dev 
+sudo apt-get install mongodb
+sudo apt-get install libboost-all-dev
+sudo apt-get install cmake
+sudo apt-get install git 
 sudo apt-get install libsnappy-dev
-pip install python-snappy
+sudo apt-get install python-snappy
 ```
 最后两个包的原因请看 https://github.com/vnpy/vnpy/issues/639
 
@@ -150,9 +153,7 @@ MongoDB客户端方面推荐使用Robomongo，下载[官方压缩包](https://ro
 
 ```bash
     apt-get install build-essential
-    apt-get install libboost-all-dev
     apt-get install python-dev
-    apt-get install cmake
 ```
 
 
