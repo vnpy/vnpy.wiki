@@ -6,6 +6,7 @@
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
 - [安装和配置MongoDB](#安装和配置MongoDB)
+- [准备编译工具](#准备编译工具)
 - [安装vn.py](#安装vn.py)
 - [运行VnTrader](#运行VnTrader)
 
@@ -144,6 +145,15 @@ logpath=/var/log/mongodb/mongodb.log
 dbpath 是数据文件存储路径，logpath 是日志文件存储路径。
 
 MongoDB客户端方面推荐使用Robomongo，下载[官方压缩包](https://robomongo.org/)，解压后进入到bin目录，双击robomongo即可。
+
+## 准备编译工具
+
+```bash
+    apt-get install build-essential
+    apt-get install libboost-all-dev
+    apt-get install python-dev
+    apt-get install cmake
+```
 
 
 ## 安装vn.py
