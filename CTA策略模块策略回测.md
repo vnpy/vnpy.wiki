@@ -244,7 +244,7 @@ vnpy的回测引擎位于**vnpy/trader/app/ctaStrategy/ctaBacktesting.py**，此
 #### 回测过程流程图
 下图为基于策略特定参数的回测过程
 
-![Markdown](http://i2.muimg.com/1949/27b14a36a8eab294.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%98.png?Expires=1518418533&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=KZ3YRWuiH2x3ME9hFB9zM%2FC1WPM%3D)
 
 
 #### 回测过程详解
@@ -317,11 +317,11 @@ engine.showBacktestingResult()
 
 ##### 跑回测主要流程图
 
-![Markdown](http://i2.muimg.com/1949/67010fee5697591a.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%981.png?Expires=1518418555&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=7wPA6JY2O3qj36LybzI48bJqOnE%3D)
 
 ##### 显示回测结果主要流程图
 
-![Markdown](http://i2.muimg.com/1949/a6fe68cf654034ad.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%983.png?Expires=1518418586&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=TUtoveyK8BSqJJm2xqbhZgPZWhM%3D)
 
 ##### 计算回测结果主要流程图
 计算回测结果是采用贪婪算法将成交单按时间顺序逐一做开平仓清算。下图只是给出主要的逻辑步骤，具体细节参考代码，即：
@@ -333,7 +333,7 @@ def calculateBacktestingResult(self):
     ...
 ```
 
-![Markdown](http://i1.piimg.com/1949/090046d12c042cff.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/result.png?Expires=1518418653&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=yLN0clwBazpo2iSV%2FhjSjd4MYSc%3D)
 
 ## 读懂回测报告
 在IPython下运行AtrRsiStrategy策略的回测，示例中使用的是VS2013下的IPython环境。示例中的vnpy代码位于**F:\vnpy**。读者可自行调整为自己机器上的vnpy代码所在目录。
@@ -411,7 +411,7 @@ In [8]: # 显示回测结果
 2017-02-08 19:01:24.791000	亏损交易平均值	-4,714.52
 2017-02-08 19:01:24.791000	盈亏比：	1.85
 ```
-![Markdown](http://p1.bpimg.com/1949/eed341b9a62b4271.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%986.png?Expires=1518418748&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=iPJP3XC3LXZ%2FKDcysY1peNWqN2U%3D)
 
 ### 回测报告说明
 首先先解释一下回测报告里的交易是什么意思：
@@ -464,7 +464,7 @@ fixedSize = 1           # 每次交易的数量
 
 本节主要讲解普通模式的参数优化。下图为普通模式的参数优化流程图：
 
-![Markdown](http://i1.piimg.com/1949/92a4e4fc6442ba3d.png)
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%984.png?Expires=1518418772&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=MVIu7JOxXapXdJqZ6tdroJ73r8w%3D)
 
 下表为支持的优化目标键值:
 
@@ -645,13 +645,8 @@ In [18]: ## 运行单进程优化函数，自动输出结果
 ## 多进程优化
 本节主要讲解参数的优化的多进程模式。由于Python的GIL原因，多进程模式可以更好的利用CPU的多核，提高优化参数速度。由于vnpy已经提供RPC模块，所以可以基于RPC模块实现分布式参数优化。
 
-**多进程参数优化主流程图**
-![Markdown](http://i1.piimg.com/1949/887b64ba45efedda.png)
-
-**多进程优化函数流程图**  
-此函数由子进程执行
-
-![Markdown](http://i1.piimg.com/1949/d7021dde0af2dd8f.png)
+**多进程参数优化主流程图和优化函数流程图**
+![Markdown](http://vnpywiki.oss-cn-hangzhou.aliyuncs.com/%E7%AD%96%E7%95%A5%E5%9B%9E%E6%B5%8B_%E9%AD%94%E5%85%83/%E6%97%A0%E6%A0%87%E9%A2%985.png?Expires=1518418805&OSSAccessKeyId=TMP.AQHNYAYlyczJyLo6rmV8XN8N72xq5dqmrnmsFEObBkA2KTswgRnLQRzagMJcADAtAhRTkxjAYFFD0Nx5NlIoideFXhkKxAIVAJMyB58JP1lGz3JQ-tZGxuTxjjaw&Signature=J2v0heliia0g6KwwZlujlJUnBy8%3D)
 
 ### 多进程参数优化主流程详解
 用户只需关注多进程参数优化主流程，这里以AtrRsiStrategy策略为例，对每个步骤结合代码做以下详解。跟普通模式的参数优化的区别是最后调用多进程优化接口。笔者电脑上，示例中AtrRsiStrategy策略多进程回测的耗时约为52秒。
