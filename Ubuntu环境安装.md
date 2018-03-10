@@ -171,15 +171,17 @@ bash install.sh
 
 该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助(最新版本quantopian也可以自动安装了)
 
-# 云主机上安装时的注意事项
+## 云主机上安装时的注意事项
 （以天翼云实际情况为例）：
 如果是在云主机上安装，由于云主机的镜像一般没有图像界面支持，需要自己安装，因此可能会需要多下面一些步骤：
 
-## 安装PyQt4
+### 安装PyQt4
 http://www.riverbankcomputing.com/software/pyqt/.
 http://www.riverbankcomputing.com/software/sip/.
 从上面的连接下载：
+
 sip-4.19.tar.gz （PyQt依赖sip）
+
 PyQt4_gpl_x11-4.12.tar.gz
 
 ```bash
@@ -199,9 +201,10 @@ sudo make install
 ```
 
 一般在前面的环节中quantopian的库已经安装好了，如果缺少，可以用下列命令安装
+
 conda install -c quantopian ta-lib=0.4.9
 
-## 安装图形界面和远程桌面连接##
+### 安装图形界面和远程桌面连接
 ```bash
 sudo apt-get install xrdp
 sudo apt-get install vnc4server
