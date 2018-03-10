@@ -201,9 +201,9 @@ sudo make install
 ```
 
 一般在前面的环节中quantopian的库已经安装好了，如果缺少，可以用下列命令安装
-
+```bash
 conda install -c quantopian ta-lib=0.4.9
-
+```
 ### 安装图形界面和远程桌面连接
 ```bash
 sudo apt-get install xrdp
@@ -215,9 +215,11 @@ sudo vi /etc/xrdp/startwm.sh
 sudo service xrdp restart
 ```
 然后本地windows界面，通过远程桌面连接到云主机
+```bash
 cd ~/vnpy-1.8/examples/VnTrader
 vi CTP_connect.json  #修改用户名密码，如果需要，修改主机IP地址
 python run.py
+```
 如果报错xtpGateway找不到，可以先编辑run.py把第57、58行，相关语句先注释掉。
 
 ## 运行VnTrader
