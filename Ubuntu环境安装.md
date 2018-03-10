@@ -116,6 +116,8 @@ sudo apt-get install libsnappy-dev
 sudo apt-get install python-snappy
 ```
 最后两个包的原因请看 https://github.com/vnpy/vnpy/issues/639
+如果安装的时候报找不到mongodb，就更新一下apt的源文件信息
+sudo apt-get update
 
 ## 安装和配置MongoDB
 
@@ -167,8 +169,52 @@ MongoDB客户端方面推荐使用Robomongo，下载[官方压缩包](https://ro
 bash install.sh
 ```
 
-该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助
+该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助(最新版本quantopian也可以自动安装了)
 
+##云主机上的安装（以天翼云实际情况为例）：
+如果是在云主机上安装，由于云主机的镜像一般没有图像界面支持，需要自己安装，因此可能会需要多下面一些步骤：
+
+安装PyQt4
+http://www.riverbankcomputing.com/software/pyqt/.
+http://www.riverbankcomputing.com/software/sip/.
+从上面的连接下载：
+sip-4.19.tar.gz （PyQt依赖sip）
+PyQt4_gpl_x11-4.12.tar.gz
+
+```bash
+sudo apt-get install qt4-dev-tools
+sudo apt-get install libqwt5-qt4 libqwt5-qt4-dev
+sudo tar zxvf sip-4.19.8.tar.gz
+sudo cd sip-4.19.8
+sudo python configure.py
+sudo make install
+
+sudo cd ~
+sudo tar xzvf PyQt4_gpl_x11-4.12.tar.gz
+sudo cd PyQt4_gpl_x11-4.12
+sudo python configure-ng.py
+sudo make
+sudo make install
+```
+
+一般在前面的环节中quantopian的库已经安装好了，如果缺少，可以用下列命令安装
+conda install -c quantopian ta-lib=0.4.9
+
+安装图形界面和远程桌面连接
+```bash
+sudo apt-get install xrdp
+sudo apt-get install vnc4server
+sudo apt-get install xubuntu-desktop
+sudo echo "xfce4-session" >~/.xsession
+sudo vi /etc/xrdp/startwm.sh
+#在. /etc/X11/Xsesion这一行前面加上一行，内容是：xfce4-session
+sudo service xrdp restart
+```
+然后本地windows界面，通过远程桌面连接到云主机
+cd ~/vnpy-1.8/examples/VnTrader
+vi CTP_connect.json  #修改用户名密码，如果需要，修改主机IP地址
+python run.py
+如果报错xtpGateway找不到，可以先编辑run.py把第57、58行，相关语句先注释掉。
 
 ## 运行VnTrader
 
