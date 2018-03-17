@@ -40,7 +40,7 @@ VnTrader对接了目前vn.py项目中所有的交易API，包括期货、股票�
 
 ![SimNow服务器地址](http://note.youdao.com/yws/public/resource/af33e5203c2b0c623054e1e8c5a14ac3/xmlnote/F77964BC2EDE45F3927044E4CEB479A3/1554)
 
-其中Trade Front和Market Front分别为交易和行情服务器地址，注意不要填返。
+其中Trade Front和Market Front分别为交易和行情服务器地址，注意不要填反。
 
 如果想要使用实盘账号进行交易，则brokerID需要向期货公司的客户经理咨询（比如国泰君安期货的brokerID是2071），交易和行情服务器地址可以在期货公司提供的快期客户端的登录界面上“测速与代理”功能中查找到。比如打开国泰君安期货的快期软件的测速功能，可以看到具体的服务器地址（如下图所示），用户可以根据网络状况挑选一个网速较快的地址，填写入CTP_connect.json的配置文件中。
 
