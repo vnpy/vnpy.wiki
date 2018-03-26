@@ -1,3 +1,5 @@
+最新High Sierra系统，不运行ctp接口的版本
+
 # 安装项目
 ## Homebrew
 * 确保XCode已经安装，若没有安装，可以去App Store里搜索下载
