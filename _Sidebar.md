@@ -3,6 +3,7 @@
 * [环境安装](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
     * [Windows](https://github.com/vnpy/vnpy/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
     * [Ubuntu](https://github.com/vnpy/vnpy/wiki/Ubuntu环境安装)
+    * [MacOS](https://github.com/vnpy/vnpy/wiki/MacOS%E5%AE%89%E8%A3%85(%E6%9C%80%E6%96%B0high-sirra%E7%B3%BB%E7%BB%9F%EF%BC%8C%E4%B8%8D%E8%BF%90%E8%A1%8Cctp%E6%8E%A5%E5%8F%A3))
 
 * [VnTrader基本使用](https://github.com/vnpy/vnpy/wiki/VnTrader%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 
