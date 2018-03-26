@@ -32,6 +32,7 @@ $ pyenv local anaconda2-4.0.0 #项目下运行
 
 ## 安装pip和项目依赖
 ```
+$ pip install vnpy
 $ pip install requirements.txt
 ```
 ## 运行项目
