@@ -80,6 +80,10 @@ mongod -install -serviceName MongoDB -serviceDisplayName MongoDB -logpath C:\Mon
 
 安装好后，进入之前解压文件夹下的examples/VnTrader，双击VnTrader.bat，即可启动如上图中显示的VnTrader交易系统。
 
+如果在安装过程中，明明已经安装了pyqt，但是还是出现"ImportError: No module named PyQt"模块不存在之类的错误，可能的一个解决方案是：*打开anaconda命令行窗口（windows启动栏--所有程序--anaconda2--anaconda2 prompt），在这个anaconda命令行环境下，重新运行vnpy的安装程序。安装好之后，在这个环境下启动示例程序。
+另外，安装好wingide环境之后，如果直接双击图标，和在anaconda中起到wingide，path变量是不一样的。
+
+
 
 ## 阿里云服务器win2012安装vnpy
 
