@@ -236,4 +236,7 @@ python run.py
 
 ## 中文字体安装（如果使用的是英文版ubuntu Linux）
 如果系统中没有安装中文字体，图形界面中的中文就会显示为方块。解决方案：
+
+```bash
 sudo apt install fonts-wqy-zenhei
+```
