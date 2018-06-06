@@ -233,3 +233,7 @@ python run.py
 出现下图所显示的界面，则说明安装成功：
 
 ![成功运行](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/41successnoctp.png)
+
+## 中文字体安装（如果使用的是英文版ubuntu Linux）
+如果系统中没有安装中文字体，图形界面中的中文就会显示为方块。解决方案：
+sudo apt install fonts-wqy-zenhei
