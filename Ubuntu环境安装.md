@@ -103,6 +103,11 @@ source ~/.bashrc
 
 ![Python环境安装成功](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/2133verifyifsuccess.png)
 
+由于vnpy最近对python3的兼容，需要安装future模块，[ImportError: No module named 'Queue'](https://github.com/vnpy/vnpy/issues/639)
+```bash
+pip install future
+```
+
 ## 安装依赖项
 
 执行如下两行命令分别安装应用软件和pip的库
