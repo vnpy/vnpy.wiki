@@ -176,6 +176,8 @@ bash install.sh
 
 该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助(最新版本quantopian也可以自动安装了)
 
+可能会碰到的编译问题[EClient.h:350 class auto_ptr](https://github.com/vnpy/vnpy/issues/765)
+
 ## 云主机上安装时的注意事项
 （以天翼云实际情况为例）：
 如果是在云主机上安装，由于云主机的镜像一般没有图像界面支持，需要自己安装，因此可能会需要多下面一些步骤：
