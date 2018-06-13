@@ -174,9 +174,10 @@ MongoDB客户端方面推荐使用Robomongo，下载[官方压缩包](https://ro
 bash install.sh
 ```
 
-该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助(最新版本quantopian也可以自动安装了)
+* 该脚本会自动安装vn.py的相关依赖库。注意这里有quantopian的package（通过aws）无法下载，请哪位找一个mirror，或者安装人员需要某些特殊服务的帮助(最新版本quantopian也可以自动安装了)
 
-可能会碰到的编译问题[EClient.h:350 class auto_ptr](https://github.com/vnpy/vnpy/issues/765)
+* 可能会碰到的编译问题[EClient.h:350 class auto_ptr](https://github.com/vnpy/vnpy/issues/765)
+* 使用虚拟机或者云服务器的开发者请注意，编译过程需要4GB或以上内存，否则可能造成中途退出。
 
 ## 云主机上安装时的注意事项
 （以天翼云实际情况为例）：
