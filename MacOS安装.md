@@ -35,7 +35,7 @@ $ pyenv local anaconda2-4.0.0 #项目下运行
 ## 安装pip和项目依赖
 ```
 $ pip install vnpy
-$ pip install requirements.txt
+$ pip install -r requirements.txt
 ```
 ## 运行项目
 先把```examples/VnTrader/run_simple.py```文件下的```from vnpy.trader.gateway import ctpGateway```和```me.addGateway(ctpGateway)```注释，然后运行```python run_simple.py```
