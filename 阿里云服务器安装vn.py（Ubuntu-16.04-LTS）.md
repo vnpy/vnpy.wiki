@@ -8,7 +8,7 @@
 
 ## 第二步：开启swap
 * 阿里云有现成的[帮助文档](https://help.aliyun.com/knowledge_detail/42534.html?spm=5176.10695662.1996646101.searchclickresult.35aa544ckabE9u)  
-* 此处使用最低配置（1核/1G/40G Ubuntu 16.04 LTS）安装，建议配置5G左右虚拟内存，响应代码做如下修改：
+* 此处使用最低配置（1核/1G/40G Ubuntu 16.04 LTS）安装，建议配置5G左右虚拟内存，对应代码做如下修改：
 > dd if=/dev/zero of=/mnt/swap bs=1M count=5120  
   
 * 安装结束后可以释放swap空间。
