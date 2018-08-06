@@ -74,6 +74,8 @@ mongod -install -serviceName MongoDB -serviceDisplayName MongoDB -logpath C:\Mon
 
 ## 安装vn.py
 
+首先更新pip的安装源, 改为清华源. 方法参考: https://www.jianshu.com/p/d31f4d293791
+
 从[Github上的Release页面](https://github.com/vnpy/vnpy/releases)下载最新的发行版，解压后双击install.bat自动执行安装。安装过程中会询问是否要通过conda安装talib，请输入y并回车即可。若出现http访问失败等报错，可能是因为境外网络访问的原因，建议翻墙后重试。
 
 ![image](http://note.youdao.com/yws/api/personal/file/WEB74fae154ea460c1115c268ae94c0874c?method=download&shareKey=fd07ed02cf216bae1981f997eec02320)
