@@ -64,7 +64,7 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 打开win + r，打开cmd命令，输入以下内容
 mongod -install -serviceName MongoDB -serviceDisplayName MongoDB -logpath C:\MongoDB\data\log\mongod.log -dbpath C:\MongoDB\data\db -directoryperdb
 
-这里的目录要与数据库配置文件mongod.cfg内的信息保持一致。
+这里的目录要与数据库配置文件mongod.cfg内的信息保持一致。（cd进入.\MongoDB\Server\3.4\bin目录运行命令或者是在bin目录下shift右键管理员模式运行的cmd，不在bin目录下会报错。）
 
 这样win+R， 输入services.msc中就可以看到MongoDB服务了，可以在这里打开或停止服务。 也可以选择cmd命令行使用net start MongoDB和net stop MongoDB。
  
@@ -95,4 +95,3 @@ mongod -install -serviceName MongoDB -serviceDisplayName MongoDB -logpath C:\Mon
    4. 完毕，进入C:\vnpy-1.7.2\examples\VnTrader目录，python run.py,按照报错提示安装缺少的模块，（pip install future;pip install snappy;等等）；
    5. python run.py, 成功看到界面。
    
-
