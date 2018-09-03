@@ -15,14 +15,25 @@
     * [策略实盘](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98)
     * [配置文件](https://github.com/vnpy/vnpy/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E9%A3%8E%E6%A0%BC%E5%88%86%E4%BA%AB)
 
+* 算法交易模块
+    * GUI界面使用
+    * CSV加载启动
+    * 算法功能介绍
+    * 开发定制算法
+    * 算法RPC服务
+    * 注意事项
+
 * [价差交易模块](https://github.com/vnpy/vnpy/wiki/%E4%BB%B7%E5%B7%AE%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97)
 
 * [行情记录模块](https://github.com/vnpy/vnpy/wiki/%E8%A1%8C%E6%83%85%E8%AE%B0%E5%BD%95%E6%A8%A1%E5%9D%97)
 
+* 期权交易模块
+
 * [数据解决方案](https://github.com/vnpy/vnpy/wiki/%E6%95%B0%E6%8D%AE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
     * [上海中期](https://github.com/vnpy/vnpy/wiki/%E4%B8%8A%E6%B5%B7%E4%B8%AD%E6%9C%9F%E6%95%B0%E6%8D%AE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
     * [天勤数据](https://github.com/vnpy/vnpy/wiki/%E5%A4%A9%E5%8B%A4%E7%BB%88%E7%AB%AF%E6%95%B0%E6%8D%AE%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
-
+    * CoinAPI.io
+    
 * [事件引擎](https://github.com/vnpy/vnpy/wiki/%E4%BA%8B%E4%BB%B6%E5%BC%95%E6%93%8E)
 
 * [应用模块开发](https://github.com/vnpy/vnpy/wiki/%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9D%97%E5%BC%80%E5%8F%91GUI%E7%95%8C%E9%9D%A2)
