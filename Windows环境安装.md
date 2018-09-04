@@ -31,13 +31,14 @@ vn.py项目的底层API接口封装开发时使用的编译环境为VS2013，因
 
 MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python中使用十分方便，也是vn.py项目所使用的主要数据库，下载的地址：[MongoDB](https://www.mongodb.com/download-center#community)。
 
-下载时请选择**Windows Server 2008 R2 64-bit and later, with SSL support x64**，**注意，必须是3.4版本，3.6版本安装时会卡死**，安装时同样除了选择自定义安装目录外，不要修改任何其他的配置。MongoDB默认安装路径为C:\Program Files\MongoDB\Server\3.4\，以下操作基于该默认路径。
+下载时请选择**Windows Server 2008 R2 64-bit and later, with SSL support x64**，**注意，必须是3.4版本，3.6版本安装时会卡死**。安装时若非必须，请不要修改默认配置。
 
 #### 将MongoDB安装为Windows服务
 
- * 如果安装的是MongoDB 4.0以上版本，在安装的时候勾选"Install MongoD as windows service"即可，然后请看[下一节安装vn.py](#安装vnpy)。
+ * 如果安装的是MongoDB 4.0以上版本，在安装的时候勾选"Install MongoD as windows service"即可（默认已勾上），然后请看[下一节安装vn.py](#安装vnpy)。
  * 如果安装的是MongoDB 3.x版本，请往下看。
 
+MongoDB默认安装路径为C:\Program Files\MongoDB\Server\3.4\，以下操作基于该默认路径。
 创建保存数据用的数据库目录：
 
 1. 在C:\创建data目录
