@@ -14,7 +14,7 @@ Tony,24,female,
 这定义了一个表格：
 
 |name|age|sex|comment|
-|----------|
+|----|-|-|----|
 |Alice|20|male|beauty|
 |Tony|24|female| |
 
@@ -23,8 +23,9 @@ Tony,24,female,
 
 算法交易载入CSV时，每一行代表一个算法，表头应该由templateName、settingName和算法参数组成。
 例如：
+
 |templateName|settingName|vtSymbol|orderVolume|interval|minTickSpread|direction|price|priceType|offset|totalVolume|
-|---|
+|---|-|-|-|-|-|-|-|-|-|-|
 |DMA 直接委托||cu1901||||多|48120.0|限价|开仓|1|
 |SelfTrade 刷单||cu1812|100|20|10
 对应的CSV：
@@ -41,8 +42,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 
 下面是v1.9.0内置算法的参数列表和templateName一览：
 ##### Arbitrage 套利
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|Arbitrage 套利
 |activeVtSymbol|主动腿代码
 |passiveVtSymbol|被动腿代码
@@ -51,8 +53,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 |interval|运行间隔
 
 ##### BestLimit 最优限价
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|BestLimit 最优限
 |vtSymbol|代码
 |direction|多/空
@@ -60,8 +63,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 |volume|数量
         
 ##### DMA 直接委托
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|DMA 直接委托
 |vtSymbol|代码
 |direction|多/空
@@ -71,8 +75,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 |offset|开仓/平仓
         
 ##### Iceberg 冰山
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|Iceberg 冰山
 |vtSymbol|代码
 |direction|多/空
@@ -84,8 +89,9 @@ SelfTrade 刷单,,cu1812,100,20,10
         
 
 ##### Sniper 狙击手
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|Sniper 狙击手
 |vtSymbol|代码
 |direction|多/空
@@ -103,8 +109,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 |minTickSpread|最小价差
         
 ##### STOP 条件委托
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|STOP 条件委托
 |vtSymbol|代码
 |direction|多/空
@@ -114,8 +121,9 @@ SelfTrade 刷单,,cu1812,100,20,10
 |priceAdd|超价格
         
 ##### TWAP 时间加权平均
+
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|TWAP 时间加权平均
 |vtSymbol|代码
 |direction|多/空
