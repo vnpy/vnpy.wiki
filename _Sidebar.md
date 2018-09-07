@@ -15,9 +15,9 @@
     * [策略实盘](https://github.com/vnpy/vnpy/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E7%AD%96%E7%95%A5%E5%AE%9E%E7%9B%98)
     * [配置文件](https://github.com/vnpy/vnpy/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E9%A3%8E%E6%A0%BC%E5%88%86%E4%BA%AB)
 
-* [算法交易模块](https://github.com/vnpy/vnpy/wiki/vnpy%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93GUI%E7%95%8C%E9%9D%A2%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-    * [GUI界面使用](https://github.com/vnpy/vnpy/wiki/vnpy%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93GUI%E7%95%8C%E9%9D%A2%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
-    * [CSV加载启动](https://github.com/vnpy/vnpy/wiki/vnpy%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93CSV%E8%BD%BD%E5%85%A5%E6%96%B9%E6%B3%95)
+* [算法交易模块](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97%EF%BC%9AGUI%E7%95%8C%E9%9D%A2%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+    * [GUI界面使用](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97%EF%BC%9AGUI%E7%95%8C%E9%9D%A2%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+    * [CSV加载启动](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97%EF%BC%9ACSV%E8%BD%BD%E5%85%A5%E6%96%B9%E6%B3%95)
     * 算法功能介绍
     * 开发定制算法
     * 算法RPC服务
