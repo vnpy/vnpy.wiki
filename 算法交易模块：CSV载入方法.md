@@ -102,7 +102,7 @@ SelfTrade 刷单,,cu1812,100,20,10
 ##### SelfTrade 刷单
 
 |表头|含义/定值|
-|--|
+|-|-|
 |templateName|SelfTrade 刷单
 |vtSymbol|代码
 |orderVolume|单词刷单量
