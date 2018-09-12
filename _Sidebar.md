@@ -20,7 +20,7 @@
     * [CSV加载启动](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97%EF%BC%9ACSV%E8%BD%BD%E5%85%A5%E6%96%B9%E6%B3%95)
     * [算法功能介绍](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%EF%BC%9A%E7%AE%97%E6%B3%95%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
     * [开发定制算法](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%EF%BC%9A%E5%BC%80%E5%8F%91%E5%AE%9A%E5%88%B6%E7%AE%97%E6%B3%95)
-    * 算法RPC服务
+    * [算法RPC服务](https://github.com/vnpy/vnpy/wiki/%E7%AE%97%E6%B3%95%E4%BA%A4%E6%98%93%EF%BC%9A%E7%AE%97%E6%B3%95RPC%E6%9C%8D%E5%8A%A1)
     * 注意事项
 
 * [价差交易模块](https://github.com/vnpy/vnpy/wiki/%E4%BB%B7%E5%B7%AE%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97)
