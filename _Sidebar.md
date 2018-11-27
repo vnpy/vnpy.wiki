@@ -5,6 +5,7 @@
     * [Ubuntu](https://github.com/vnpy/vnpy/wiki/Ubuntu环境安装)
     * [MacOS](https://github.com/vnpy/vnpy/wiki/MacOS%E5%AE%89%E8%A3%85)
     * [阿里云(Ubuntu)](https://github.com/vnpy/vnpy/wiki/%E9%98%BF%E9%87%8C%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E8%A3%85vn.py%EF%BC%88Ubuntu-16.04-LTS%EF%BC%89)
+    * [使用docker镜像]https://github.com/vnpy/vnpy/wiki/vnpy-1.9.1%E7%9A%84docker%E9%95%9C%E5%83%8F%E7%9A%84%E4%BD%BF%E7%94%A8%E4%B8%8E%E5%88%B6%E4%BD%9C
 
 * [VnTrader基本使用](https://github.com/vnpy/vnpy/wiki/VnTrader%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
 
