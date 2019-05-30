@@ -15,6 +15,13 @@
 * 设置当前项目的环境为2.7.13版本：```$ pyenv local 2.7.13```
 * 设置全局项目的环境为2.7.13版本：```$ pyenv global 2.7.13```
 
+常见问题：
+
+### 1. zlib 扩展包缺失
+```Build failed: "ERROR: The Python zlib extension was not compiled. Missing the zlib?"```
+可尝试使用临时CFLAGS环境变量引导查询zlib headers，如下：
+```CFLAGS="-I$(xcrun --show-sdk-path)/usr/include" pyenv install -v 2.7.13```
+
 详情可以移步项目：https://github.com/pyenv/pyenv
 
 ## 安装项目依赖
