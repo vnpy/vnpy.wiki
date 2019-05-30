@@ -11,7 +11,7 @@
 ```$ brew install pyenv```
 
 关键命令：
-* 安装版本：```$ pyenv install 2.7.8```
+* 安装版本：```$ pyenv install 2.7.13```
 * 设置当前项目的环境为2.7.13版本：```$ pyenv local 2.7.13```
 * 设置全局项目的环境为2.7.13版本：```$ pyenv global 2.7.13```
 
