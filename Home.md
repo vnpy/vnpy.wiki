@@ -1,3 +1,3 @@
-欢迎来到vn.py项目的文档Wiki，请使用右侧的目录来查找内容。
+最新v2.0版本的文档，请访问：[http://www.vnpy.com/docs/cn/index.html](http://www.vnpy.com/docs/cn/index.html)。
 
-目录中未提供链接的内容是尚未编写的文档，有兴趣编写的朋友欢迎联系我，除了在编写中可以得到细致的问题解答外也可以获得一定的现金酬劳。
+本Wiki中的内容为vn.py版本v1.0（基于Python 2.7）的老文档，不适用于v2.0版本，仅作为存档保留。
