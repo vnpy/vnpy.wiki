@@ -36,6 +36,7 @@ $ brew install cartr/qt4/pyqt # 因为项目要求pyqt4，当前homebrew会安�
 $ brew install snappy
 $ brew install cmake
 $ brew install ta-lib
+$ brew install postgresql 
 ```
 
 ## 安装Anaconda 4.0.0版本
