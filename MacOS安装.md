@@ -56,4 +56,5 @@ $ pip install -r requirements.txt
 
 ## 如果出现“zsh: command not found: brew”运行下列命令
 /bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+
 序列号选择中科大（1）Refer:https://blog.csdn.net/wangyun71/article/details/108560873
