@@ -54,3 +54,6 @@ $ pip install -r requirements.txt
 先把```examples/VnTrader/run_simple.py```文件下的```from vnpy.trader.gateway import ctpGateway```和```me.addGateway(ctpGateway)```注释，然后运行```python run_simple.py```
 
 
+## 如果出现“zsh: command not found: brew”运行下列命令
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+序列号选择中科大（1）Refer:https://blog.csdn.net/wangyun71/article/details/108560873
