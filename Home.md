@@ -13,7 +13,7 @@ Anaconda是一套针对科学计算打包的Python发行版，其中包含了一
 
 Anaconda自带python，如果非必须，请不要独自安装官方的python版本，以免出现冲突无法解决。
 
-请注意，项目的运行环境必须为Python 2.7 32位版本（Python 3版本或者64位版本均无法使用），自行下载时请不要选错版本。下载地址：[Anaconda2-Windows-x86](https://linkify.me/X5dGPAp)。
+请注意，项目的运行环境必须为Python 2.7 32位版本（Python 3版本或者64位版本均无法使用），自行下载时请不要选错版本。下载地址：[Anaconda2-Windows-x86](https://linkify.me/63wbVYJ)。
 
 安装Anaconda时，记得勾选"Add Anaconda to my PATH environment variable"。若在安装过程中出现一些异常情况（如提示Menu创建失败、某个py文件最后无法写入等），请安装vcredist 2008和2010版本后再次尝试（32位和64位版本一起安装）。
 
@@ -22,7 +22,7 @@ Anaconda自带python，如果非必须，请不要独自安装官方的python版
 
 Visual C++ Redistributable Packages for VS2013，简称vcredist，是使用VS2013开发的C++程序运行时所需的基础库环境。
 
-vn.py项目的底层API接口封装开发时使用的编译环境为VS2013，因此需要安装vcredist 2013 x86版本，下载地址：[Visual C++ Redistributable Packages for VS2013](https://linkify.me/QRnmZMB)。
+vn.py项目的底层API接口封装开发时使用的编译环境为VS2013，因此需要安装vcredist 2013 x86版本，下载地址：[Visual C++ Redistributable Packages for VS2013](https://linkify.me/GxwoMPw)。
 
 下载时请选择**vcredist_x86.exe**，并按照默认安装即可。
 
