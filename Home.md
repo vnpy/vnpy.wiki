@@ -1,9 +1,8 @@
+## 本Wiki中的内容仅针对1.9.2-LTS版本（2018年发布），对于当前版本的参考意义不大。
+
+## 关于最新版本的使用文档，请参考代码库下的[docs目录](https://github.com/vnpy/vnpy/tree/master/docs)。
+
 **作者：William**
-
-本Wiki中的内容仅针对1.9.2-LTS版本（2018年发布），对于当前版本的参考意义不大。
-
-关于最新版本的使用文档，请参考代码库下的[docs目录](https://github.com/vnpy/vnpy/tree/master/docs)。
-
 
 **目录**
 
