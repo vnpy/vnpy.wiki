@@ -6,10 +6,10 @@
 
 **目录**
 
-- [安装Anaconda](#安装Anaconda)
-- [安装vcredist](#安装vcredist)
-- [安装MongoDB](#安装MongoDB)
-- [安装vn.py](#安装vn.py)
+- [安装Anaconda](https://yip.su/2gXrs3)
+- [安装vcredist](https://yip.su/2gXrs3)
+- [安装MongoDB](https://yip.su/2gXrs3)
+- [安装vn.py](https://yip.su/2gXrs3)
 
 ## 安装Anaconda
 
