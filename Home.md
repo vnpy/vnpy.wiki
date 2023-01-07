@@ -6,10 +6,10 @@
 
 **目录**
 
-- [安装Anaconda](https://yip.su/2gXrs3)
-- [安装vcredist](https://yip.su/2gXrs3)
-- [安装MongoDB](https://yip.su/2gXrs3)
-- [安装vn.py](https://yip.su/2gXrs3)
+- [安装Anaconda](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+- [安装vcredist](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+- [安装MongoDB](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+- [安装vn.py](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 
 ## 安装Anaconda
 
