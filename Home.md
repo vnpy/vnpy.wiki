@@ -17,7 +17,7 @@ Anaconda是一套针对科学计算打包的Python发行版，其中包含了一
 
 Anaconda自带python，如果非必须，请不要独自安装官方的python版本，以免出现冲突无法解决。
 
-请注意，项目的运行环境必须为Python 2.7 32位版本（Python 3版本或者64位版本均无法使用），自行下载时请不要选错版本。下载地址：[Anaconda2-Windows-x86](https://linkify.me/QaJhgPv)。
+请注意，项目的运行环境必须为Python 2.7 32位版本（Python 3版本或者64位版本均无法使用），自行下载时请不要选错版本。下载地址：[Anaconda2-Windows-x86](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)。
 
 安装Anaconda时，记得勾选"Add Anaconda to my PATH environment variable"。若在安装过程中出现一些异常情况（如提示Menu创建失败、某个py文件最后无法写入等），请安装vcredist 2008和2010版本后再次尝试（32位和64位版本一起安装）。
 
